@@ -1,0 +1,677 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+\usepackage{amsmath,amssymb,mathtools,bm}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{listings}
+\usepackage[most]{tcolorbox}
+\usepackage{xepersian}
+\settextfont{XB Zar}
+\setlatintextfont{Liberation Serif}
+\setdigitfont{XB Zar}
+
+\hypersetup{colorlinks=true,linkcolor=blue!60!black,urlcolor=blue!60!black}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{مدل توقف بهینه}
+\fancyhead[L]{شوک مستقل و فرایند AR(1)}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}
+\setlist[enumerate]{itemsep=4pt,topsep=5pt}
+\setlist[itemize]{itemsep=3pt,topsep=5pt}
+\definecolor{navy}{RGB}{24,54,91}
+\definecolor{pale}{RGB}{239,245,251}
+\newtcolorbox{keybox}{colback=pale,colframe=navy,boxrule=.7pt,arc=2mm,left=2mm,right=2mm}
+\newtcolorbox{notebox}{colback=yellow!7,colframe=orange!60!black,boxrule=.6pt,arc=2mm,left=2mm,right=2mm}
+\lstset{basicstyle=\ttfamily\small,breaklines=true,frame=single,backgroundcolor=\color{gray!5},numbers=left,numberstyle=\tiny}
+\title{\textbf{\Huge یادداشت جامع مدل توقف بهینه}\\[6pt]
+\Large از شوک مستقل و هم‌توزیع تا شوک دارای پویایی AR(1)}
+\author{گردآوری و تدوین بر اساس مباحث همین گفتگو}
+\date{\today}
+
+\begin{document}
+\maketitle
+\begin{center}
+	\begin{tcolorbox}[width=.92\textwidth,colback=pale,colframe=navy,arc=2mm]
+		این جزوه بازسازی منظم و آموزشیِ مطالبی است که در همین گفت‌وگو درباره مدل توقف بهینه بررسی شد. ابتدا حالت شوک مستقل (IID) حل می‌شود؛ سپس فرض استقلال زمانی کنار گذاشته شده و شوک مطلوبیت با یک فرایند خودرگرسیو مرتبه اول روی لگاریتم آن مدل‌سازی می‌شود.
+	\end{tcolorbox}
+\end{center}
+\tableofcontents
+\newpage
+
+\section{صورت مسئله و شهود اقتصادی}
+
+فرد در هر دوره دو انتخاب دارد:
+\begin{enumerate}
+	\item \textbf{مصرف/توقف (Eat):} در همین دوره مصرف می‌کند و ارزش جاری را به دست می‌آورد؛ پس از آن فرایند تصمیم‌گیری پایان می‌یابد.
+	\item \textbf{صبر کردن (Not eat):} در این دوره مصرف نمی‌کند، ثروت خود را به دوره بعد منتقل می‌کند و در دوره بعد با شوک مطلوبیت جدید دوباره تصمیم می‌گیرد.
+\end{enumerate}
+
+متغیرها:
+\begin{itemize}
+	\item $w>0$: ثروت یا موجودی قابل انتقال در ابتدای دوره؛
+	\item $\varepsilon>0$: شوک مطلوبیت/ذائقه؛
+	\item $\rho>0$: ضریب رشد ثروت در صورت صبر؛
+	\item $\beta\in(0,1)$: ضریب تنزیل؛
+	\item $\gamma$: پارامتر انحنای تابع مطلوبیت، با فرض $\gamma\ne1$ در نمایش CRRA زیر.
+\end{itemize}
+
+مطلوبیت حاصل از مصرف در وضعیت $(w,\varepsilon)$ برابر است با
+\[
+	U(w,\varepsilon)=\varepsilon\frac{w^{1-\gamma}}{1-\gamma}.
+\]
+بنابراین ارزش انتخاب مصرف فوری:
+\[
+	V^{eat}(w,\varepsilon)=\varepsilon\frac{w^{1-\gamma}}{1-\gamma}.
+\]
+
+اگر فرد صبر کند، ثروت دوره بعد $\rho w$ خواهد بود و شوک بعدی $\varepsilon'$ است. ارزش صبر برابر امید ریاضی تنزیل‌شده ارزش بهینه دوره بعد است:
+\[
+	V^{noteat}(w,\varepsilon)=\beta E\left[V(\rho w,\varepsilon')\mid\varepsilon\right].
+\]
+
+در نتیجه معادله بلمن عمومی:
+\[
+	\boxed{
+		V(w,\varepsilon)=\max\left\{
+		\varepsilon\frac{w^{1-\gamma}}{1-\gamma},
+		\ \beta E[V(\rho w,\varepsilon')\mid\varepsilon]
+		\right\}.}
+	\tag{1}
+\]
+
+\begin{keybox}
+	\textbf{منطق تصمیم:} اگر ارزش مصرف فوری از ارزش مورد انتظار صبر بیشتر باشد، فرد مصرف می‌کند؛ در غیر این صورت صبر می‌کند. مرز بین این دو ناحیه، آستانه توقف بهینه است.
+\end{keybox}
+
+\section{کاهش بُعد با استفاده از همگنی}
+
+هر دو گزینه نسبت به ثروت همگن از درجه $1-\gamma$ هستند. بنابراین تابع ارزش را به شکل زیر می‌نویسیم:
+\[
+	V(w,\varepsilon)=\frac{w^{1-\gamma}}{1-\gamma}v(\varepsilon).
+	\tag{2}
+\]
+با جایگذاری در جزء ادامه:
+\begin{align*}
+	V^{noteat}(w,\varepsilon)
+	 & =\beta E\left[
+		           \frac{(\rho w)^{1-\gamma}}{1-\gamma}v(\varepsilon')
+		           \mid\varepsilon\right] \\
+	 & =\frac{w^{1-\gamma}}{1-\gamma}
+	\beta\rho^{1-\gamma}
+	E[v(\varepsilon')\mid\varepsilon].
+\end{align*}
+پارامتر ترکیبی زیر را تعریف می‌کنیم:
+\[
+	\boxed{\kappa\equiv\beta\rho^{1-\gamma}.}
+	\tag{3}
+\]
+پس معادله بلمنِ بدون بُعد به صورت زیر درمی‌آید:
+\[
+	\boxed{
+		v(\varepsilon)=\max\left\{
+		\varepsilon,\ \kappa E[v(\varepsilon')\mid\varepsilon]
+		\right\}.}
+	\tag{4}
+\]
+این تبدیل مهم است؛ زیرا مسئله‌ای که ابتدا به ثروت و شوک وابسته بود، به یک مسئله تابعی فقط بر حسب شوک تبدیل شد.
+
+\begin{notebox}
+	برای همگرایی معمول الگوریتم تکرار تابع ارزش، شرط کافی متعارف $\kappa<1$ است. این شرط در ادامه برای بحث انقباضی بودن عملگر بلمن استفاده می‌شود.
+\end{notebox}
+
+\section{حالت اول: شوک مستقل و هم‌توزیع (IID)}
+
+\subsection{فرض IID و پیامد آن}
+
+در حالت IID، توزیع شوک دوره بعد به شوک جاری وابسته نیست:
+\[
+	f(\varepsilon'\mid\varepsilon)=f(\varepsilon').
+\]
+در نتیجه:
+\[
+	E[v(\varepsilon')\mid\varepsilon]
+	=\int_0^\infty v(\varepsilon')f(\varepsilon')\,d\varepsilon'
+\]
+به $\varepsilon$ جاری وابسته نیست. بنابراین ارزش صبر کردن، وقتی بر حسب مقیاس ثروت نوشته شود، نسبت به شوک جاری ثابت است. از سوی دیگر ارزش مصرف فوری برابر $\varepsilon$ و صعودی در شوک است.
+
+پس در حالت متعارف، یک آستانه $\bar\varepsilon$ وجود دارد:
+\[
+	\begin{cases}
+		\varepsilon<\bar\varepsilon    & : \text{صبر کن،}  \\
+		\varepsilon\geq\bar\varepsilon & : \text{مصرف کن.}
+	\end{cases}
+	\tag{5}
+\]
+در نقطه آستانه، فرد بین دو انتخاب بی‌تفاوت است.
+
+\subsection{شرط بی‌تفاوتی در آستانه}
+
+در آستانه:
+\[
+	V^{eat}(w,\bar\varepsilon)
+	=V^{noteat}(w,\bar\varepsilon).
+\]
+با حذف عامل مشترک ثروت و استفاده از تعریف $\kappa$:
+\[
+	\bar\varepsilon
+	=\kappa E[v(\varepsilon')].
+	\tag{6}
+\]
+در دوره بعد اگر $\varepsilon'<\bar\varepsilon$ باشد، فرد صبر می‌کند و ارزش بدون‌بُعد او $v(\varepsilon')$ است؛ اگر $\varepsilon'\geq\bar\varepsilon$ باشد، مصرف می‌کند و ارزش برابر $\varepsilon'$ خواهد بود. بنابراین:
+\[
+	v(\varepsilon')=
+	\begin{cases}
+		v^{noteat}(\varepsilon'), & \varepsilon'<\bar\varepsilon,    \\
+		\varepsilon',             & \varepsilon'\geq\bar\varepsilon.
+	\end{cases}
+\]
+با توجه به اینکه ارزش صبر در حالت IID ثابت است و در مرز با $\bar\varepsilon$ برابر می‌شود، در ناحیه صبر مقدار آن $\bar\varepsilon$ است. بنابراین:
+\[
+	E[v(\varepsilon')]
+	=\int_0^{\bar\varepsilon}\bar\varepsilon f(\varepsilon')\,d\varepsilon'
+	+\int_{\bar\varepsilon}^{\infty}\varepsilon'f(\varepsilon')\,d\varepsilon'.
+\]
+از شرط (6):
+\[
+	\bar\varepsilon
+	=\kappa\left[
+		\bar\varepsilon F(\bar\varepsilon)
+		+\int_{\bar\varepsilon}^{\infty}\varepsilon'f(\varepsilon')\,d\varepsilon'
+		\right].
+	\tag{7}
+\]
+با استفاده از
+\[
+	\bar\varepsilon F(\bar\varepsilon)
+	+\int_{\bar\varepsilon}^{\infty}\varepsilon'f(\varepsilon')\,d\varepsilon'
+	=\bar\varepsilon+
+	\int_{\bar\varepsilon}^{\infty}(\varepsilon'-\bar\varepsilon)f(\varepsilon')\,d\varepsilon',
+\]
+رابطه آستانه به شکل فشرده زیر نوشته می‌شود:
+\[
+	\boxed{
+		\bar\varepsilon(1-\kappa)
+		=\kappa\int_{\bar\varepsilon}^{\infty}
+		(\varepsilon'-\bar\varepsilon)f(\varepsilon')\,d\varepsilon'.}
+	\tag{8}
+\]
+یا با نماد انتگرال نسبت به توزیع:
+\[
+	\boxed{
+		\bar\varepsilon(1-\beta\rho^{1-\gamma})
+		=\beta\rho^{1-\gamma}
+		\int_{\bar\varepsilon}^{\infty}
+		(\varepsilon'-\bar\varepsilon)\,dF(\varepsilon').}
+	\tag{9}
+\]
+این معادله، آستانه توقف را به‌صورت ضمنی تعیین می‌کند. برای به دست آوردن مقدار عددی آستانه باید توزیع شوک و پارامترها مشخص باشند.
+
+\subsection{تفسیر اقتصادی رابطه آستانه}
+
+سمت چپ رابطه (8)، $\bar\varepsilon(1-\kappa)$، به هزینه فرصتِ صبر در آستانه مربوط است. سمت راست، ارزش مورد انتظارِ افزایش شوک در دوره بعد نسبت به آستانه را اندازه می‌گیرد؛ این افزایش فقط در حالت‌هایی اهمیت دارد که شوک آینده از آستانه بالاتر باشد. هرچه احتمال یا اندازه شوک‌های بالاتر از آستانه بیشتر باشد، انگیزه صبر کردن بیشتر می‌شود و آستانه می‌تواند بالاتر برود.
+
+\section{اثر ضریب تنزیل بر آستانه در حالت IID}
+
+در این قسمت مشتق $d\bar\varepsilon/d\beta$ را از رابطه ضمنی آستانه به دست می‌آوریم.
+
+تعریف می‌کنیم:
+\[
+	a\equiv\rho^{1-\gamma},\qquad \kappa=\beta a,
+\]
+و
+\[
+	M(\bar\varepsilon)\equiv
+	\int_{\bar\varepsilon}^{\infty}
+	(\varepsilon'-\bar\varepsilon)\,dF(\varepsilon').
+\]
+رابطه آستانه:
+\[
+	\bar\varepsilon(1-\beta a)=\beta a M(\bar\varepsilon).
+	\tag{10}
+\]
+
+\subsection{مشتق تابع $M$}
+
+با قاعده لایبنیتز:
+\[
+	M'(\bar\varepsilon)
+	=-\underbrace{(\bar\varepsilon-\bar\varepsilon)f(\bar\varepsilon)}_{0}
+	-\int_{\bar\varepsilon}^{\infty}1\,dF(\varepsilon').
+\]
+پس:
+\[
+	\boxed{M'(\bar\varepsilon)=-(1-F(\bar\varepsilon)).}
+	\tag{11}
+\]
+تفسیر: با بالا رفتن آستانه، هم مجموعه شوک‌هایی که از آستانه عبور می‌کنند کوچک‌تر می‌شود و هم مازاد شوک نسبت به آستانه کاهش می‌یابد.
+
+\subsection{مشتق‌گیری ضمنی}
+
+از دو طرف رابطه (10) نسبت به $\beta$ مشتق می‌گیریم. چون $\bar\varepsilon$ خودش تابع $\beta$ است:
+\[
+	\frac{d}{d\beta}
+	\left[\bar\varepsilon(1-\beta a)\right]
+	=
+	\frac{d}{d\beta}
+	\left[\beta aM(\bar\varepsilon)\right].
+\]
+سمت چپ:
+\[
+	\bar\varepsilon'(1-\beta a)-a\bar\varepsilon.
+\]
+سمت راست:
+\[
+	aM(\bar\varepsilon)+\beta aM'(\bar\varepsilon)\bar\varepsilon'.
+\]
+پس:
+\[
+	\bar\varepsilon'(1-\beta a)-a\bar\varepsilon
+	=aM+\beta aM'\bar\varepsilon'.
+\]
+جمله‌های دارای $\bar\varepsilon'$ را در یک طرف جمع می‌کنیم:
+\[
+	\bar\varepsilon'
+	\left[1-\beta a-\beta aM'\right]
+	=a(\bar\varepsilon+M).
+\]
+با جایگذاری رابطه (11):
+\[
+	1-\beta a-\beta aM'
+	=1-\beta a+\beta a(1-F(\bar\varepsilon))
+	=1-\beta aF(\bar\varepsilon).
+\]
+بنابراین:
+\[
+	\boxed{
+		\frac{d\bar\varepsilon}{d\beta}
+		=
+		\frac{\rho^{1-\gamma}
+			[\bar\varepsilon+M(\bar\varepsilon)]}
+		{1-\beta\rho^{1-\gamma}F(\bar\varepsilon)}.}
+	\tag{12}
+\]
+از خود رابطه آستانه (10) داریم:
+\[
+	\bar\varepsilon(1-\beta a)=\beta aM
+	\quad\Longrightarrow\quad
+	\bar\varepsilon+M=\frac{\bar\varepsilon}{\beta a}.
+\]
+در نتیجه شکل ساده‌تر مشتق:
+\[
+	\boxed{
+		\frac{d\bar\varepsilon}{d\beta}
+		=
+		\frac{\bar\varepsilon}
+		{\beta[1-\beta\rho^{1-\gamma}F(\bar\varepsilon)]}.}
+	\tag{13}
+\]
+اگر $\bar\varepsilon>0$ و $\beta\rho^{1-\gamma}<1$ باشد، مخرج مثبت است؛ بنابراین:
+\[
+	\boxed{\frac{d\bar\varepsilon}{d\beta}>0.}
+\]
+یعنی افزایش ضریب تنزیل، آستانه توقف را بالا می‌برد. با ارزشمندتر شدن آینده، فرد برای مصرف فوری به شوک مطلوبیت بالاتری نیاز دارد و بیشتر صبر می‌کند.
+
+\section{حالت دوم: شوک دارای پویایی AR(1)}
+
+\subsection{چرا فرض IID را کنار می‌گذاریم؟}
+
+در حالت IID، شوک آینده مستقل از شوک امروز بود؛ بنابراین ارزش صبر به وضعیت جاری وابسته نبود. اما در بسیاری از کاربردها شوک‌ها ماندگارند: اگر شوک امروز بالا باشد، احتمال دارد شوک فردا نیز بالا باشد. در این حالت، صبر کردن در وضعیت جاری خوب می‌تواند ارزشمندتر از صبر کردن در وضعیت جاری ضعیف باشد.
+
+برای مدل‌سازی شوک مثبت، فرایند AR(1) را روی لگاریتم شوک تعریف می‌کنیم:
+\[
+	x_t\equiv\ln\varepsilon_t.
+\]
+فرض می‌کنیم:
+\[
+	\boxed{
+		x_{t+1}=(1-\phi)\mu+\phi x_t+\sigma u_{t+1},
+		\qquad u_{t+1}\sim N(0,1),\quad |\phi|<1.}
+	\tag{14}
+\]
+در نتیجه:
+\[
+	\boxed{
+		\varepsilon_{t+1}
+		=\exp\left[(1-\phi)\mu+\phi\ln\varepsilon_t+\sigma u_{t+1}\right].}
+	\tag{15}
+\]
+این مشخصات باعث می‌شود $\varepsilon_t$ همواره مثبت باشد.
+
+پارامترها:
+\begin{itemize}
+	\item $\phi$: ضریب پایداری/ماندگاری شوک؛
+	\item $\mu$: میانگین بلندمدت لگاریتم شوک؛
+	\item $\sigma$: انحراف معیار نوآوری تصادفی؛
+	\item $u_{t+1}$: شوک استاندارد نرمال.
+\end{itemize}
+اگر $0<\phi<1$ باشد، شوک‌ها ماندگاری مثبت دارند. اگر $\phi=0$ باشد، لگاریتم شوک در هر دوره از توزیع ثابتی و مستقل از گذشته می‌آید؛ در این حالت به فرض IID بازمی‌گردیم.
+
+\subsection{توزیع شرطی شوک آینده}
+
+با توجه به (14)، مشروط بر $x_t=x$ داریم:
+\[
+	x_{t+1}\mid x_t=x
+	\sim N((1-\phi)\mu+\phi x,\sigma^2).
+\]
+از آنجا که $\varepsilon'=\exp(x')$، چگالی شرطی لگ‌نرمال شوک آینده برابر است با:
+\[
+	\boxed{
+		f(\varepsilon'\mid\varepsilon)=
+		\frac{1}{\varepsilon'\sigma\sqrt{2\pi}}
+		\exp\left[
+			-\frac{
+				\left(\ln\varepsilon'-(1-\phi)\mu-\phi\ln\varepsilon\right)^2
+			}{2\sigma^2}
+			\right],\quad \varepsilon'>0.}
+	\tag{16}
+\]
+نکته اساسی این است که این چگالی به $\varepsilon$ جاری وابسته است. بنابراین توزیع شوک آینده با تغییر شوک امروز تغییر می‌کند.
+
+\subsection{معادله بلمن در حالت AR(1)}
+
+معادله بلمن اصلی همچنان برقرار است:
+\[
+	V(w,\varepsilon)=\max\left\{
+	\varepsilon\frac{w^{1-\gamma}}{1-\gamma},
+	\beta\int_0^\infty V(\rho w,\varepsilon')
+	f(\varepsilon'\mid\varepsilon)d\varepsilon'
+	\right\}.
+	\tag{17}
+\]
+با استفاده از همان همگنی و همان تعریف $\kappa$:
+\[
+	\boxed{
+		v(\varepsilon)=\max\left\{
+		\varepsilon,\
+		\kappa\int_0^\infty v(\varepsilon')
+		f(\varepsilon'\mid\varepsilon)d\varepsilon'
+		\right\}.}
+	\tag{18}
+\]
+تفاوت کلیدی با حالت IID در عبارت شرطی است:
+\[
+	E[v(\varepsilon')\mid\varepsilon]
+\]
+که اکنون تابعی از شوک جاری $\varepsilon$ است. در نتیجه ارزش ادامه دادن دیگر یک خط افقی ثابت در نمودار شوک جاری نیست.
+
+\section{آستانه توقف در حالت AR(1)}
+
+\subsection{ساختار سیاست آستانه‌ای}
+
+می‌توان بررسی کرد که آیا سیاست بهینه همچنان از نوع آستانه‌ای است یا نه. اگر سیاست آستانه‌ای باشد، عددی به نام $\bar\varepsilon$ وجود دارد که:
+\[
+	\begin{cases}
+		\varepsilon<\bar\varepsilon    & : \text{صبر کردن بهینه است},  \\
+		\varepsilon\geq\bar\varepsilon & : \text{مصرف کردن بهینه است}.
+	\end{cases}
+	\tag{19}
+\]
+اما برخلاف حالت IID، این ساختار را نباید صرفاً از روی معادله بلمن قطعی فرض کرد؛ باید پس از حل عددی بررسی شود که ناحیه توقف واقعاً یک بازه بالایی و مرز آن یکتا است.
+
+اگر چنین سیاستی برقرار باشد:
+\[
+	v(\varepsilon)=
+	\begin{cases}
+		v^{noteat}(\varepsilon), & \varepsilon<\bar\varepsilon,    \\
+		\varepsilon,             & \varepsilon\geq\bar\varepsilon.
+	\end{cases}
+	\tag{20}
+\]
+
+\subsection{معادله تابع ارزش در ناحیه صبر}
+
+برای $\varepsilon<\bar\varepsilon$، فرد صبر می‌کند. در دوره بعد دو حالت ممکن است:
+\begin{itemize}
+	\item اگر $\varepsilon'<\bar\varepsilon$ باشد، دوره بعد نیز در ناحیه صبر است و ارزش آن $v(\varepsilon')$ خواهد بود؛
+	\item اگر $\varepsilon'\geq\bar\varepsilon$ باشد، دوره بعد مصرف می‌کند و ارزش برابر $\varepsilon'$ است.
+\end{itemize}
+پس:
+\[
+	\boxed{
+		v(\varepsilon)=\kappa\left[
+			\int_0^{\bar\varepsilon}v(\varepsilon')
+			f(\varepsilon'\mid\varepsilon)d\varepsilon'
+			+
+			\int_{\bar\varepsilon}^{\infty}\varepsilon'
+			f(\varepsilon'\mid\varepsilon)d\varepsilon'
+			\right],
+		\quad \varepsilon<\bar\varepsilon.}
+	\tag{21}
+\]
+این یک معادله انتگرالی برای تابع ارزش در ناحیه ادامه است.
+
+\subsection{شرط مرزی بی‌تفاوتی}
+
+در نقطه آستانه، مصرف فوری و صبر کردن ارزش یکسان دارند:
+\[
+	v^{eat}(\bar\varepsilon)=v^{noteat}(\bar\varepsilon).
+\]
+پس:
+\[
+	\boxed{
+		\bar\varepsilon=\kappa\left[
+			\int_0^{\bar\varepsilon}v(\varepsilon')
+			f(\varepsilon'\mid\bar\varepsilon)d\varepsilon'
+			+
+			\int_{\bar\varepsilon}^{\infty}\varepsilon'
+			f(\varepsilon'\mid\bar\varepsilon)d\varepsilon'
+			\right].}
+	\tag{22}
+\]
+رابطه (21) به همراه شرط مرزی (22)، آستانه و تابع ارزش را به‌طور مشترک تعیین می‌کنند.
+
+\begin{keybox}
+	\textbf{نتیجه مهم:} در حالت AR(1)، عموماً نمی‌توان مانند حالت IID یک معادله اسکالر ساده برای آستانه نوشت و آن را مستقل از تابع ارزش حل کرد. ابتدا باید تابع ارزش را به دست آورد؛ سپس نقطه‌ای را پیدا کرد که در آن ارزش مصرف فوری با ارزش ادامه برابر می‌شود.
+\end{keybox}
+
+\section{تبدیل به فضای لگاریتمی}
+
+برای محاسبه عددی، کار با $x=\ln\varepsilon$ ساده‌تر است. تعریف می‌کنیم:
+\[
+	q(x)\equiv v(e^x).
+\]
+همچنین:
+\[
+	m(x)=(1-\phi)\mu+\phi x.
+\]
+آنگاه معادله بلمن به صورت زیر درمی‌آید:
+\[
+	\boxed{
+		q(x)=\max\left\{
+		e^x,\
+		\kappa\int_{-\infty}^{\infty}
+		q(x')\frac{1}{\sigma}
+		\varphi\left(\frac{x'-m(x)}{\sigma}\right)dx'
+		\right\},}
+	\tag{23}
+\]
+که در آن $\varphi$ چگالی نرمال استاندارد است:
+\[
+	\varphi(z)=\frac{1}{\sqrt{2\pi}}e^{-z^2/2}.
+\]
+در این نمایش، انتخاب مصرف فوری $e^x$ و ارزش ادامه، امید ریاضی شرطی تابع $q$ است.
+
+\section{حل عددی با تکرار تابع ارزش}
+
+\subsection{گام اول: ساخت شبکه}
+
+یک شبکه از مقادیر لگاریتم شوک تعریف می‌کنیم:
+\[
+	x_1<x_2<\cdots<x_N.
+\]
+برای پوشش مناسب دنباله‌های توزیع نرمال، می‌توان دامنه را حول میانگین بلندمدت $\mu$ انتخاب کرد. واریانس بلندمدت فرایند (14) برابر است با:
+\[
+	\operatorname{Var}(x_t)=\frac{\sigma^2}{1-\phi^2}.
+\]
+بنابراین انحراف معیار بلندمدت:
+\[
+	s_x=\frac{\sigma}{\sqrt{1-\phi^2}}.
+\]
+یک دامنه عملی اولیه می‌تواند چند برابر $s_x$ در دو سوی $\mu$ باشد؛ سپس با افزایش دامنه و تعداد نقاط، پایداری نتایج بررسی شود.
+
+\subsection{گام دوم: ساخت ماتریس انتقال}
+
+ماتریس $P$ احتمال انتقال از حالت شبکه $x_i$ به بازه مربوط به حالت $x_j$ را ثبت می‌کند:
+\[
+	P_{ij}=\Pr(x_{t+1}\in\text{بازه }j\mid x_t=x_i).
+\]
+برای ساخت آن، مرزهای شبکه را $b_0,\ldots,b_N$ در نظر می‌گیریم. با تعریف
+\[
+	m_i=(1-\phi)\mu+\phi x_i,
+\]
+احتمال هر بازه برابر است با:
+\[
+	\boxed{
+		P_{ij}=
+		\Phi\left(\frac{b_j-m_i}{\sigma}\right)
+		-\Phi\left(\frac{b_{j-1}-m_i}{\sigma}\right),}
+	\tag{24}
+\]
+که $\Phi$ تابع توزیع تجمعی نرمال استاندارد است. در دو انتهای شبکه، مرزها را به ترتیب $-\infty$ و $+\infty$ می‌گیریم تا احتمال‌های دنباله نیز لحاظ شوند. در نتیجه هر سطر ماتریس باید تقریباً جمعی برابر یک داشته باشد.
+
+\subsection{گام سوم: مقدار اولیه}
+
+یک حدس اولیه برای تابع ارزش روی شبکه انتخاب می‌کنیم. انتخاب ساده:
+\[
+	q_i^{(0)}=e^{x_i}.
+\]
+این حدس یعنی در شروع فرض می‌کنیم فرد در همه حالت‌ها مصرف می‌کند. الگوریتم بعداً ارزش صبر کردن را نیز وارد محاسبه می‌کند.
+
+\subsection{گام چهارم: به‌روزرسانی بلمن}
+
+در تکرار $n$، ارزش ادامه در حالت $i$ برابر است با:
+\[
+	C_i^{(n)}=\kappa\sum_{j=1}^N P_{ij}q_j^{(n)}.
+\]
+سپس تابع ارزش جدید:
+\[
+	\boxed{
+		q_i^{(n+1)}=\max\{e^{x_i},C_i^{(n)}\}.}
+	\tag{25}
+\]
+این دو مرحله را تکرار می‌کنیم تا تغییر تابع ارزش کوچک شود:
+\[
+	\max_i|q_i^{(n+1)}-q_i^{(n)}|<\text{tol}.
+\]
+اگر $\kappa<1$ باشد، عملگر بلمن در نرم سوپریمم انقباضی است؛ بنابراین تکرار تابع ارزش به تابع ارزش یکتای مسئله همگرا می‌شود، مشروط بر آنکه تقریب شبکه و انتگرال‌گیری به‌درستی انجام شده باشند.
+
+\subsection{گام پنجم: استخراج آستانه}
+
+پس از همگرایی، برای هر حالت محاسبه می‌کنیم:
+\[
+	D_i=e^{x_i}-\kappa\sum_jP_{ij}q_j.
+	\tag{26}
+\]
+اگر $D_i\geq0$ باشد، مصرف فوری دست‌کم به اندازه صبر ارزش دارد؛ اگر $D_i<0$ باشد، ادامه دادن ارزشمندتر است. آستانه جایی است که $D(x)$ از منفی به مثبت عبور می‌کند:
+\[
+	e^{\bar x}=\kappa E[q(x_{t+1})\mid x_t=\bar x],
+	\qquad \bar\varepsilon=e^{\bar x}.
+	\tag{27}
+\]
+برای دقت بیشتر می‌توان محل عبور را بین دو نقطه شبکه درون‌یابی کرد.
+
+\begin{notebox}
+	پس از محاسبه باید بررسی شود که ناحیه $D(x)<0$ در سمت چپ و ناحیه $D(x)\geq0$ در سمت راست قرار گرفته باشد. اگر چند بار علامت عوض شود، سیاست بهینه لزوماً یک آستانه ساده ندارد یا شبکه/تقریب عددی نیازمند بررسی است.
+\end{notebox}
+
+\section{مقایسه اقتصادی حالت IID و AR(1)}
+
+\begin{center}
+	\begin{tabular}{p{.25\textwidth}p{.31\textwidth}p{.31\textwidth}}
+		\toprule
+		                            & \textbf{شوک IID}         & \textbf{شوک AR(1)}                    \\
+		\midrule
+		وابستگی شوک آینده به امروز  & ندارد                    & دارد، مگر $\phi=0$                    \\
+		توزیع شرطی آینده            & مستقل از $\varepsilon_t$ & وابسته به $\varepsilon_t$             \\
+		ارزش ادامه نسبت به شوک جاری & ثابت                     & عموماً متغیر                           \\
+		معادله آستانه               & رابطه ضمنی اسکالر (9)    & همراه با تابع ارزش، روابط (21) و (22) \\
+		روش حل                      & حل معادله آستانه         & تکرار تابع ارزش و استخراج مرز         \\
+		\bottomrule
+	\end{tabular}
+\end{center}
+
+\subsection{اثر ماندگاری}
+
+وقتی $0<\phi<1$ باشد، شوک فعلی اطلاعاتی درباره شوک آینده دارد. اگر شوک فعلی بالا باشد، میانگین شرطی شوک لگاریتمی آینده نیز بالاتر است:
+\[
+	E[x_{t+1}\mid x_t]= (1-\phi)\mu+\phi x_t.
+\]
+پس در وضعیت مطلوب فعلی، احتمال تداوم وضعیت مطلوب بیشتر است. این امر می‌تواند ارزش صبر کردن را افزایش دهد؛ با این حال، مقدار و جهت تغییر آستانه نسبت به حالت IID به پارامترها و شکل توزیع بستگی دارد و نباید بدون حل مدل درباره اندازه آن حکم قطعی داد.
+
+\subsection{بازگشت به حالت IID}
+
+اگر $\phi=0$:
+\[
+	x_{t+1}=\mu+\sigma u_{t+1},
+\]
+که توزیع شوک آینده دیگر به $x_t$ وابسته نیست. بنابراین ماتریس انتقال در همه سطرها یکسان می‌شود و مدل AR(1) به حالت شوک مستقل با توزیع لگ‌نرمال فروکاسته می‌شود. این یک آزمون مهم برای کد عددی است: با قرار دادن $\phi=0$، جواب عددی باید با جواب حاصل از حل معادله IID سازگار شود.
+
+\section{نکات عملی و کنترل صحت محاسبات}
+
+\begin{enumerate}
+	\item \textbf{کنترل جمع سطرهای ماتریس انتقال:} برای هر $i$ باید $\sum_jP_{ij}\simeq1$ باشد.
+	\item \textbf{کنترل همگرایی:} علاوه بر کوچک بودن تغییر تابع ارزش، نتیجه را با شبکه ریزتر نیز مقایسه کنید.
+	\item \textbf{کنترل دامنه:} اگر آستانه نزدیک مرز شبکه قرار گرفته باشد، دامنه را گسترش دهید.
+	\item \textbf{کنترل سیاست آستانه‌ای:} نمودار $D(x)$ را رسم کنید و تعداد تغییر علامت‌ها را بررسی کنید.
+	\item \textbf{کنترل حالت IID:} با $\phi=0$، جواب را با معادله (9) مقایسه کنید.
+	\item \textbf{کنترل پارامتر تنزیل و رشد:} مقدار $\kappa=\beta\rho^{1-\gamma}$ را محاسبه کنید؛ شرط $\kappa<1$ برای انقباضی بودن استاندارد عملگر تکرار تابع ارزش اهمیت دارد.
+\end{enumerate}
+
+\section{جمع‌بندی نهایی}
+
+در هر دو نسخه مدل، انتخاب فرد بین مصرف فوری و صبر کردن است و همگنی تابع مطلوبیت اجازه می‌دهد ثروت از مسئله حذف شود. تفاوت تعیین‌کننده در قانون حرکت شوک است:
+
+\begin{itemize}
+	\item در حالت IID، شوک آینده مستقل از شوک جاری است؛ بنابراین ارزش ادامه نسبت به وضعیت جاری ثابت می‌شود و آستانه از یک معادله اسکالر به دست می‌آید.
+	\item در حالت AR(1)، شوک امروز اطلاعاتی درباره شوک فردا دارد؛ ارزش ادامه به وضعیت جاری وابسته است و باید تابع ارزش و آستانه به‌صورت مشترک حل شوند.
+	\item در حالت AR(1)، روش طبیعی حل، گسسته‌سازی فضای حالت، ساخت ماتریس انتقال و اجرای تکرار تابع ارزش است.
+\end{itemize}
+
+\begin{keybox}
+	\[
+		\boxed{\text{IID: معادله آستانه (9)}}
+		\qquad
+		\boxed{\text{AR(1): بلمن (23) + تکرار تابع ارزش (25)}}
+	\]
+	این دو رابطه، خلاصه تفاوت روش حل در دو ساختار تصادفی هستند.
+\end{keybox}
+
+\appendix
+\section{شبه‌کد الگوریتم عددی}
+
+\begin{lstlisting}
+Input: beta, rho, gamma, phi, mu, sigma
+kappa = beta * rho**(1-gamma)
+
+1. Build an evenly spaced grid x[1:N].
+2. Build bin boundaries b[0:N].
+3. For each current state x[i]:
+       mean_next = (1-phi)*mu + phi*x[i]
+       For each bin j:
+           P[i,j] = NormalCDF((b[j]-mean_next)/sigma)
+                    - NormalCDF((b[j-1]-mean_next)/sigma)
+4. Initialize q[i] = exp(x[i]).
+5. Repeat:
+       continuation = kappa * P
+@ q
+       q_new = maximum(exp(x), continuation)
+       error = max(abs(q_new-q))
+       q = q_new
+   until error < tolerance.
+6. D = exp(x) - kappa * P
+@ q
+7. Find the crossing of D from negative to nonnegative.
+8. threshold = exp(interpolated_crossing)
+9. Check that the stopping region is an upper interval.
+\end{lstlisting}
+
+\section{حدود این جزوه}
+
+این جزوه مطالب همین گفت‌وگو را به شکل پیوسته و آموزشی بازسازی می‌کند؛ از جمله صورت مسئله، کاهش بُعد، استخراج آستانه در حالت IID، مشتق آستانه نسبت به ضریب تنزیل، تعمیم شوک به AR(1)، معادله بلمن شرطی و الگوریتم عددی. برای محاسبه یک آستانه عددی مشخص، باید مقادیر پارامترهای $\beta,\rho,\gamma,\phi,\mu,\sigma$ تعیین شوند. همچنین در این متن، AR(1) روی لگاریتم شوک فرض شده است تا مثبت بودن شوک مطلوبیت تضمین شود.
+
+\end{document}
