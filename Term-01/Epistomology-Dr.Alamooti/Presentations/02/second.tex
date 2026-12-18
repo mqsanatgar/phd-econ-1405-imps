@@ -20,6 +20,9 @@
 \usepackage{xepersian}
 
 \settextfont{Vazirmatn}
+% \setlatintextfont{Comfortaa}
+\setlatintextfont{Nunito}
+
 % اگر Vazirmatn نداری، یکی از این‌ها را فعال کن:
 % \settextfont{XB Niloofar}
 % \settextfont{Yas}
@@ -102,7 +105,7 @@
 \subtitle{\lr{Lucas, R. \& Sargent, T. (1981)}}
 \author{رابرت لوکاس و توماس سارجنت}
 \institute{}
-\date{}
+\date{\today}
 
 % ============================================================
 % دستورات سفارشی
@@ -155,7 +158,7 @@
 		{\color{white}\small استاد درس}\\[0.15cm]
 		{\color{white}\Large\bfseries دکتر مسعود محمدی الموتی}\\[0.5cm]
 
-		{\color{AccentOrange}\normalsize ۲۱ مهر ۱۴۰۵}
+		{\color{AccentOrange}\normalsize \today}
 
 	\end{center}
 \end{frame}
@@ -303,7 +306,9 @@
 	\end{alertblock}
 	\vspace{0.3cm}
 	\begin{block}{راه‌حل سنتی}
-		اعمال محدودیت‌های پیشینی (a priori) بر پارامترها:
+		اعمال محدودیت‌های پیشینی
+		\lr{(a priori)}
+		بر پارامترها:
 		\begin{enumerate}
 			\item صفر کردن بسیاری از عناصر $A$ و $B$
 			\item محدودیت بر ساختار خطاها ($R$)
@@ -370,8 +375,8 @@
 \begin{frame}{مدل تعادلی: اصول}
 	\begin{block}{دو فرض بنیادی}
 		\begin{enumerate}
-			\item \keyword{بازارها تسویه می‌شوند} (Markets Clear)
-			\item \keyword{عوامل بهینه‌سازی می‌کنند} (Agents Optimize)
+			\item \keyword{بازارها تسویه می‌شوند} \lr{(Markets Clear)}
+			\item \keyword{عوامل بهینه‌سازی می‌کنند} \lr{(Agents Optimize)}
 		\end{enumerate}
 	\end{block}
 	\vspace{0.3cm}
@@ -406,16 +411,20 @@
 		تولید فقط وقتی از سطح طبیعی فاصله می‌گیرد که سطح قیمت واقعی با انتظار قبلی \important{تفاوت} داشته باشد.
 	\end{alertblock}
 	\vspace{0.4cm}
-	\begin{columns}[T]
+	\begin{columns}
 		\begin{column}{0.48\textwidth}
-			\begin{exampleblock}{اگر $p_t > E_{t-1}p_t$}
+			\begin{exampleblock}{
+					\centering
+					اگر $p_t > E_{t-1}p_t$}
 				\centering
 				تولید \highlight{افزایش} می‌یابد
 			\end{exampleblock}
 		\end{column}
 		\hfill
 		\begin{column}{0.48\textwidth}
-			\begin{alertblock}{اگر $p_t < E_{t-1}p_t$}
+			\begin{alertblock}{
+					\centering
+					اگر $p_t < E_{t-1}p_t$}
 				\centering
 				تولید \important{کاهش} می‌یابد
 			\end{alertblock}
@@ -539,23 +548,27 @@
 	\begin{LTR}
 		\begin{columns}[T]
 			\begin{column}{0.48\textwidth}
-				\begin{alertblock}{اگر دولت...}
-					\begin{itemize}
-						\item سیاست را نظام‌مند کند
-						\item قاعده پولی را تغییر دهد
-						\item اطلاعات نادرست پخش کند
-					\end{itemize}
-				\end{alertblock}
+				\begin{RTL}
+					\begin{exampleblock}{آنگاه...}
+						\begin{itemize}
+							\item فقط اختلال ایجاد می‌شود
+							\item رفتار عوامل پیش‌بینی می‌شود
+							\item رفاه بهبود نمی‌یابد
+						\end{itemize}
+					\end{exampleblock}
+				\end{RTL}
 			\end{column}
 			\hfill
 			\begin{column}{0.48\textwidth}
-				\begin{exampleblock}{آنگاه...}
-					\begin{itemize}
-						\item فقط اختلال ایجاد می‌شود
-						\item رفتار عوامل پیش‌بینی می‌شود
-						\item رفاه بهبود نمی‌یابد
-					\end{itemize}
-				\end{exampleblock}
+				\begin{RTL}
+					\begin{alertblock}{اگر دولت...}
+						\begin{itemize}
+							\item سیاست را نظام‌مند کند
+							\item قاعده پولی را تغییر دهد
+							\item اطلاعات نادرست پخش کند
+						\end{itemize}
+					\end{alertblock}
+				\end{RTL}
 			\end{column}
 		\end{columns}
 	\end{LTR}
@@ -677,7 +690,7 @@
 	\begin{frame}[plain]
 		\centering
 		\vspace{1.5cm}
-		{\color{white}\Huge\bfseries پایان مقاله دوم}\\[0.8cm]
+		% {\color{white}\Huge\bfseries پایان مقاله دوم}\\[0.8cm]
 		{\color{white}\large پایان ارائه}\\[0.5cm]
 		{\color{AccentOrange}\Large\bfseries با تشکر از توجه شما}
 	\end{frame}

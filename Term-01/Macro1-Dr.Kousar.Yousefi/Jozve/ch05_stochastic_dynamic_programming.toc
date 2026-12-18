@@ -1,0 +1,50 @@
+\xpg@aux {}{persian}
+\contentsline {chapter}{\numberline {\pLRE {۵}}برنامه‌ریزی پویای تصادفی و توقف بهینه}{\pLRE {۱}}{chapter.5}%
+\contentsline {section}{جایگاه فصل و نسبت آن با منابع درس}{\pLRE {۱}}{section*.2}%
+\contentsline {section}{\numberline {\pLRE {۵}.\pLRE {۱}}از تصمیم ترتیبی تا برنامه‌ریزی پویا}{\pLRE {۱}}{section.5.1}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۱}.\pLRE {۱}}چرا تصمیم امروز به آینده وابسته است؟}{\pLRE {۱}}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۱}.\pLRE {۲}}اجزای یک مسئلهٔ بازگشتی}{\pLRE {۲}}{subsection.5.1.2}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۱}.\pLRE {۳}}اصل بهینگی و تابع ارزش}{\pLRE {۲}}{subsection.5.1.3}%
+\contentsline {section}{\numberline {\pLRE {۵}.\pLRE {۲}}کنترل تصادفی و زمان‌بندی شوک}{\pLRE {۳}}{section.5.2}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۲}.\pLRE {۱}}صورت‌بندی عمومی}{\pLRE {۳}}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۲}.\pLRE {۲}}معادلهٔ بلمن تصادفی}{\pLRE {۳}}{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۲}.\pLRE {۳}}دو ترتیب زمانی متفاوت}{\pLRE {۳}}{subsection.5.2.3}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۲}.\pLRE {۴}}فضای حالت و کفایت اطلاعات}{\pLRE {۴}}{subsection.5.2.4}%
+\contentsline {section}{\numberline {\pLRE {۵}.\pLRE {۳}}مدل توقف بهینهٔ کیک در اسلایدهای درس}{\pLRE {۴}}{section.5.3}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۳}.\pLRE {۱}}صورت مسئله و مفروضات}{\pLRE {۴}}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۳}.\pLRE {۲}}زمان‌بندی دقیق تصمیم}{\pLRE {۴}}{subsection.5.3.2}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۳}.\pLRE {۳}}ساخت معادلهٔ بلمن از دو گزینه}{\pLRE {۵}}{subsection.5.3.3}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۳}.\pLRE {۴}}چرا تابع ارزش به اندازهٔ کیک همگن است؟}{\pLRE {۵}}{subsection.5.3.4}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۳}.\pLRE {۵}}استخراج آستانهٔ توقف}{\pLRE {۶}}{subsection.5.3.5}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۳}.\pLRE {۶}}تفسیر اقتصادی آستانه}{\pLRE {۶}}{subsection.5.3.6}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۳}.\pLRE {۷}}نقش پارامترها}{\pLRE {۶}}{subsection.5.3.7}%
+\contentsline {section}{\numberline {\pLRE {۵}.\pLRE {۴}}مثال عددی حل‌شده برای قاعدهٔ آستانه‌ای}{\pLRE {۷}}{section.5.4}%
+\contentsline {section}{\numberline {\pLRE {۵}.\pLRE {۵}}توقف بهینه به‌عنوان یک مسئلهٔ عمومی‌تر}{\pLRE {۸}}{section.5.5}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۵}.\pLRE {۱}}زمان توقف}{\pLRE {۸}}{subsection.5.5.1}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۵}.\pLRE {۲}}ارزش اختیار و هزینهٔ انتظار}{\pLRE {۸}}{subsection.5.5.2}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۵}.\pLRE {۳}}کاربردهای اقتصادی}{\pLRE {۸}}{subsection.5.5.3}%
+\contentsline {section}{\numberline {\pLRE {۵}.\pLRE {۶}}پیوند برنامه‌ریزی پویا با معادلهٔ اویلر}{\pLRE {۹}}{section.5.6}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۶}.\pLRE {۱}}چرا معادلهٔ اویلر از بلمن بیرون می‌آید؟}{\pLRE {۹}}{subsection.5.6.1}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۶}.\pLRE {۲}}استخراج اویلر در محیط تصادفی}{\pLRE {۹}}{subsection.5.6.2}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۶}.\pLRE {۳}}تفسیر اقتصادی اویلر تصادفی}{\pLRE {۱۰}}{subsection.5.6.3}%
+\contentsline {section}{\numberline {\pLRE {۵}.\pLRE {۷}}مسئلهٔ مصرف–پس‌انداز با درآمد تصادفی}{\pLRE {۱۰}}{section.5.7}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۷}.\pLRE {۱}}صورت‌بندی خانوار}{\pLRE {۱۰}}{subsection.5.7.1}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۷}.\pLRE {۲}}معادلهٔ بلمن}{\pLRE {۱۰}}{subsection.5.7.2}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۷}.\pLRE {۳}}شرط مرتبهٔ اول و شرط اویلر}{\pLRE {۱۱}}{subsection.5.7.3}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۷}.\pLRE {۴}}مثال دووضعیتی از امید شرطی}{\pLRE {۱۱}}{subsection.5.7.4}%
+\contentsline {section}{\numberline {\pLRE {۵}.\pLRE {۸}}شرایط مرزی، عرضی و عدم‌پونزی}{\pLRE {۱۱}}{section.5.8}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۸}.\pLRE {۱}}چرا شرط اویلر به‌تنهایی کافی نیست؟}{\pLRE {۱۱}}{subsection.5.8.1}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۸}.\pLRE {۲}}قید بودجهٔ بین‌دوره‌ای}{\pLRE {۱۲}}{subsection.5.8.2}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۸}.\pLRE {۳}}شرط عرضی}{\pLRE {۱۲}}{subsection.5.8.3}%
+\contentsline {section}{\numberline {\pLRE {۵}.\pLRE {۹}}روش‌های حل عددی برنامه‌های پویا}{\pLRE {۱۲}}{section.5.9}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۹}.\pLRE {۱}}چرا به روش عددی نیاز داریم؟}{\pLRE {۱۲}}{subsection.5.9.1}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۹}.\pLRE {۲}}گسسته‌سازی فضای حالت}{\pLRE {۱۳}}{subsection.5.9.2}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۹}.\pLRE {۳}}تکرار تابع ارزش}{\pLRE {۱۳}}{subsection.5.9.3}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۹}.\pLRE {۴}}الگوریتم بهبود سیاست هاوارد}{\pLRE {۱۳}}{subsection.5.9.4}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۹}.\pLRE {۵}}تقریب تابع ارزش}{\pLRE {۱۴}}{subsection.5.9.5}%
+\contentsline {subsection}{\numberline {\pLRE {۵}.\pLRE {۹}.\pLRE {۶}}نفرین ابعاد}{\pLRE {۱۴}}{subsection.5.9.6}%
+\contentsline {section}{\numberline {\pLRE {۵}.\pLRE {۱۰}}الگوریتم محاسباتی برای مدل کیک}{\pLRE {۱۴}}{section.5.10}%
+\contentsline {section}{\numberline {\pLRE {۵}.\pLRE {۱۱}}جمع‌بندی مفهومی و پیوند با فصل‌های پیشین}{\pLRE {۱۵}}{section.5.11}%
+\contentsline {section}{\numberline {\pLRE {۵}.\pLRE {۱۲}}تمرین‌های پایان فصل}{\pLRE {۱۵}}{section.5.12}%
+\contentsline {section}{\numberline {\pLRE {۵}.\pLRE {۱۳}}واژه‌نامهٔ فارسی–انگلیسی}{\pLRE {۱۶}}{section.5.13}%
+\contentsline {section}{\numberline {\pLRE {۵}.\pLRE {۱۴}}منابع و محدودهٔ پوشش}{\pLRE {۱۷}}{section.5.14}%

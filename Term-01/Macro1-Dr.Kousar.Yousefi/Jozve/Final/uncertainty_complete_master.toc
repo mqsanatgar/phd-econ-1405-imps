@@ -1,0 +1,244 @@
+\xpg@aux {}{persian}
+\contentsline {chapter}{\numberline {\pLRE {۱}}فرایندهای تصادفی و ساختار اطلاعات}{\pLRE {۲}}{chapter.1}%
+\contentsline {section}{\numberline {\pLRE {۱}.\pLRE {۱}}چرا در اقتصاد کلان به فرایند تصادفی نیاز داریم؟}{\pLRE {۲}}{section.1.1}%
+\contentsline {section}{\numberline {\pLRE {۱}.\pLRE {۲}}فضای احتمال: زبان رسمی عدم‌اطمینان}{\pLRE {۲}}{section.1.2}%
+\contentsline {subsection}{\numberline {\pLRE {۱}.\pLRE {۲}.\pLRE {۱}}متغیر تصادفی}{\pLRE {۳}}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {\pLRE {۱}.\pLRE {۲}.\pLRE {۲}}توزیع مشترک و وابستگی}{\pLRE {۳}}{subsection.1.2.2}%
+\contentsline {section}{\numberline {\pLRE {۱}.\pLRE {۳}}امید ریاضی و واریانس}{\pLRE {۳}}{section.1.3}%
+\contentsline {section}{\numberline {\pLRE {۱}.\pLRE {۴}}اطلاعات و امید شرطی}{\pLRE {۴}}{section.1.4}%
+\contentsline {subsection}{\numberline {\pLRE {۱}.\pLRE {۴}.\pLRE {۱}}امید شرطی به‌عنوان پیش‌بینی بهینه}{\pLRE {۴}}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {\pLRE {۱}.\pLRE {۴}.\pLRE {۲}}قانون انتظارات مکرر}{\pLRE {۴}}{subsection.1.4.2}%
+\contentsline {section}{\numberline {\pLRE {۱}.\pLRE {۵}}فرایند تصادفی و تاریخچه}{\pLRE {۵}}{section.1.5}%
+\contentsline {subsection}{\numberline {\pLRE {۱}.\pLRE {۵}.\pLRE {۱}}تاریخچه و مجموعهٔ اطلاعات}{\pLRE {۵}}{subsection.1.5.1}%
+\contentsline {section}{\numberline {\pLRE {۱}.\pLRE {۶}}مانایی}{\pLRE {۵}}{section.1.6}%
+\contentsline {subsection}{\numberline {\pLRE {۱}.\pLRE {۶}.\pLRE {۱}}مثال: نویز سفید}{\pLRE {۶}}{subsection.1.6.1}%
+\contentsline {section}{\numberline {\pLRE {۱}.\pLRE {۷}}ارگودیسیتی: ارتباط میان مسیر و توزیع}{\pLRE {۶}}{section.1.7}%
+\contentsline {section}{\numberline {\pLRE {۱}.\pLRE {۸}}زنجیرهٔ مارکف}{\pLRE {۶}}{section.1.8}%
+\contentsline {subsection}{\numberline {\pLRE {۱}.\pLRE {۸}.\pLRE {۱}}زنجیرهٔ مارکف با فضای حالت متناهی}{\pLRE {۶}}{subsection.1.8.1}%
+\contentsline {subsection}{\numberline {\pLRE {۱}.\pLRE {۸}.\pLRE {۲}}توزیع مانا}{\pLRE {۷}}{subsection.1.8.2}%
+\contentsline {subsection}{\numberline {\pLRE {۱}.\pLRE {۸}.\pLRE {۳}}پیش‌بینی وضعیت}{\pLRE {۷}}{subsection.1.8.3}%
+\contentsline {section}{\numberline {\pLRE {۱}.\pLRE {۹}}فرایند خودرگرسیو مرتبهٔ اول: AR(1)}{\pLRE {۷}}{section.1.9}%
+\contentsline {subsection}{\numberline {\pLRE {۱}.\pLRE {۹}.\pLRE {۱}}حل بازگشتی}{\pLRE {۷}}{subsection.1.9.1}%
+\contentsline {subsection}{\numberline {\pLRE {۱}.\pLRE {۹}.\pLRE {۲}}میانگین و واریانس مانا}{\pLRE {۸}}{subsection.1.9.2}%
+\contentsline {subsection}{\numberline {\pLRE {۱}.\pLRE {۹}.\pLRE {۳}}پاسخ ضربه‌ای}{\pLRE {۸}}{subsection.1.9.3}%
+\contentsline {section}{\numberline {\pLRE {۱}.\pLRE {۱۰}}معادلات تفاضلی تصادفی خطی}{\pLRE {۸}}{section.1.10}%
+\contentsline {subsection}{\numberline {\pLRE {۱}.\pLRE {۱۰}.\pLRE {۱}}کاربرد اقتصادی: بهره‌وری کل عوامل}{\pLRE {۹}}{subsection.1.10.1}%
+\contentsline {section}{\numberline {\pLRE {۱}.\pLRE {۱۱}}از فرایند تصادفی به تصمیم اقتصادی}{\pLRE {۹}}{section.1.11}%
+\contentsline {section}{\numberline {\pLRE {۱}.\pLRE {۱۲}}جمع‌بندی مفهومی}{\pLRE {۹}}{section.1.12}%
+\contentsline {section}{\numberline {\pLRE {۱}.\pLRE {۱۳}}تمرین‌های پایان فصل}{\pLRE {۱۰}}{section.1.13}%
+\contentsline {chapter}{\numberline {\pLRE {۲}}انتخاب تحت عدم‌اطمینان، مطلوبیت انتظاری و ریسک}{\pLRE {۱۱}}{chapter.2}%
+\contentsline {section}{جایگاه فصل و نسبت آن با منابع درس}{\pLRE {۱۱}}{section*.6}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۱}}از انتخاب قطعی به انتخاب تصادفی}{\pLRE {۱۱}}{section.2.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱}.\pLRE {۱}}چرا مقایسهٔ گزینه‌ها دشوارتر می‌شود؟}{\pLRE {۱۱}}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱}.\pLRE {۲}}رخداد، وضعیت و تاریخچه}{\pLRE {۱۲}}{subsection.2.1.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱}.\pLRE {۳}}تاریخچه و اطلاعات}{\pLRE {۱۲}}{subsection.2.1.3}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱}.\pLRE {۴}}درخت احتمالات}{\pLRE {۱۲}}{subsection.2.1.4}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۲}}معیار مطلوبیت انتظاری}{\pLRE {۱۳}}{section.2.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲}.\pLRE {۱}}اصل جمع‌زدن مطلوبیت‌های وزن‌دهی‌شده}{\pLRE {۱۳}}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲}.\pLRE {۲}}چرا مطلوبیتِ میانگین با میانگینِ مطلوبیت یکی نیست؟}{\pLRE {۱۳}}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲}.\pLRE {۳}}فرض‌های معیار مطلوبیت انتظاری}{\pLRE {۱۴}}{subsection.2.2.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۳}}ریسک‌گریزی، ریسک‌خنثایی و ریسک‌پذیری}{\pLRE {۱۴}}{section.2.3}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳}.\pLRE {۱}}انحنای تابع مطلوبیت}{\pLRE {۱۴}}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳}.\pLRE {۲}}نامساوی ینسن و تفسیر اقتصادی آن}{\pLRE {۱۴}}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳}.\pLRE {۳}}معادل قطعی و صرف ریسک}{\pLRE {۱۴}}{subsection.2.3.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۴}}اندازه‌گیری ریسک‌گریزی: مطلق و نسبی}{\pLRE {۱۵}}{section.2.4}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴}.\pLRE {۱}}ریسک‌گریزی مطلق}{\pLRE {۱۵}}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴}.\pLRE {۲}}ریسک‌گریزی نسبی}{\pLRE {۱۵}}{subsection.2.4.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴}.\pLRE {۳}}تفاوت مفهومی دو شاخص}{\pLRE {۱۵}}{subsection.2.4.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۵}}دو خانوادهٔ مهم مطلوبیت: CARA و CRRA}{\pLRE {۱۶}}{section.2.5}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۵}.\pLRE {۱}}مطلوبیت با ریسک‌گریزی مطلق ثابت (CARA)}{\pLRE {۱۶}}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۵}.\pLRE {۲}}مطلوبیت با ریسک‌گریزی نسبی ثابت (CRRA)}{\pLRE {۱۶}}{subsection.2.5.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۵}.\pLRE {۳}}پارامتر ریسک‌گریزی و کشش جانشینی بین‌دوره‌ای}{\pLRE {۱۷}}{subsection.2.5.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۶}}صرف ریسک و تقریب مرتبهٔ دوم}{\pLRE {۱۷}}{section.2.6}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۷}}انتخاب پرتفوی}{\pLRE {۱۸}}{section.2.7}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۷}.\pLRE {۱}}مسئلهٔ اقتصادی}{\pLRE {۱۸}}{subsection.2.7.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۷}.\pLRE {۲}}صورت‌بندی مسئلهٔ بهینه‌سازی}{\pLRE {۱۸}}{subsection.2.7.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۷}.\pLRE {۳}}استخراج شرط مرتبهٔ اول}{\pLRE {۱۸}}{subsection.2.7.3}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۷}.\pLRE {۴}}تفسیر کوواریانسی شرط بهینگی}{\pLRE {۱۹}}{subsection.2.7.4}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۷}.\pLRE {۵}}مثال دو وضعیتی برای پرتفوی}{\pLRE {۱۹}}{subsection.2.7.5}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۸}}پیوند با انتخاب بین‌دوره‌ای و اقتصاد کلان}{\pLRE {۱۹}}{section.2.8}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۸}.\pLRE {۱}}از یک قرعهٔ یک‌دوره‌ای به مصرف در طول زمان}{\pLRE {۱۹}}{subsection.2.8.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۸}.\pLRE {۲}}معادلهٔ اویلر دارایی}{\pLRE {۲۰}}{subsection.2.8.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۸}.\pLRE {۳}}چرا پرداخت در وضعیت بد ارزش بیشتری دارد؟}{\pLRE {۲۰}}{subsection.2.8.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۹}}اشتباه‌های رایج در تحلیل انتخاب تصادفی}{\pLRE {۲۰}}{section.2.9}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۱۰}}جمع‌بندی مفهومی}{\pLRE {۲۱}}{section.2.10}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۱۱}}تمرین‌های پیشنهادی}{\pLRE {۲۱}}{section.2.11}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۱۲}}منابع و راهنمای مطالعه}{\pLRE {۲۱}}{section.2.12}%
+\contentsline {chapter}{واژه‌نامهٔ کوتاه}{\pLRE {۲۳}}{chapter*.7}%
+\contentsline {chapter}{تعادل عمومی تحت عدم‌اطمینان و بازارهای کامل}{\pLRE {۲۴}}{chapter*.8}%
+\contentsline {section}{جایگاه فصل و نسبت آن با منابع درس}{\pLRE {۲۴}}{section*.9}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۱۳}}چرا عدم‌اطمینان مسئلهٔ تعادل عمومی را تغییر می‌دهد؟}{\pLRE {۲۴}}{section.2.13}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۱۴}}ساختار فیزیکی اقتصاد: عاملان، موهبت و ترجیحات}{\pLRE {۲۵}}{section.2.14}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱۴}.\pLRE {۱}}امکان‌پذیری منابع}{\pLRE {۲۵}}{subsection.2.14.1}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۱۵}}سه ساختار نهادی: بازار کامل، ناقص و آتارکی}{\pLRE {۲۵}}{section.2.15}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱۵}.\pLRE {۱}}بازار کامل ارو–دبرو}{\pLRE {۲۵}}{subsection.2.15.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱۵}.\pLRE {۲}}بازار ناقص}{\pLRE {۲۶}}{subsection.2.15.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱۵}.\pLRE {۳}}آتارکی یا خودمختاری}{\pLRE {۲۶}}{subsection.2.15.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۱۶}}تعادل رقابتی ارو–دبرو: همهٔ معاملات در زمان صفر}{\pLRE {۲۶}}{section.2.16}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱۶}.\pLRE {۱}}قیمت کالاهای تاریخ–وضعیت}{\pLRE {۲۶}}{subsection.2.16.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱۶}.\pLRE {۲}}استخراج شرط مرتبهٔ اول}{\pLRE {۲۷}}{subsection.2.16.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱۶}.\pLRE {۳}}تعبیر اقتصادی قیمت‌های حالت}{\pLRE {۲۷}}{subsection.2.16.3}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱۶}.\pLRE {۴}}تعریف تعادل رقابتی}{\pLRE {۲۷}}{subsection.2.16.4}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۱۷}}تسهیم ریسک و هموارسازی مصرف}{\pLRE {۲۷}}{section.2.17}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱۷}.\pLRE {۱}}نسبت مطلوبیت‌های نهایی}{\pLRE {۲۷}}{subsection.2.17.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱۷}.\pLRE {۲}}چرا این شرط به معنای بیمهٔ شوک فردی است؟}{\pLRE {۲۸}}{subsection.2.17.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱۷}.\pLRE {۳}}مثال دو خانوار با موهبت‌های متقابل}{\pLRE {۲۸}}{subsection.2.17.3}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱۷}.\pLRE {۴}}حالت مطلوبیت CRRA}{\pLRE {۲۸}}{subsection.2.17.4}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۱۸}}مسئلهٔ برنامه‌ریز اجتماعی و ارتباط با تعادل رقابتی}{\pLRE {۲۹}}{section.2.18}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۱۹}}ساختار معاملاتی دوم: تعادل ترتیبی با اوراق ارو}{\pLRE {۲۹}}{section.2.19}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱۹}.\pLRE {۱}}چرا به بازارهای دوره‌به‌دوره نیاز داریم؟}{\pLRE {۲۹}}{subsection.2.19.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱۹}.\pLRE {۲}}قید بودجهٔ ترتیبی}{\pLRE {۳۰}}{subsection.2.19.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱۹}.\pLRE {۳}}شرط مرتبهٔ اول و قیمت اوراق ارو}{\pLRE {۳۰}}{subsection.2.19.3}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱۹}.\pLRE {۴}}رابطهٔ قیمت‌های ارو–دبرو و اوراق ارو}{\pLRE {۳۰}}{subsection.2.19.4}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۲۰}}قید عدم امکان بازی پونزی و حد طبیعی بدهی}{\pLRE {۳۱}}{section.2.20}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲۰}.\pLRE {۱}}مسئلهٔ استقراض نامحدود}{\pLRE {۳۱}}{subsection.2.20.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲۰}.\pLRE {۲}}قید ارزش حال و شرط غیرپونزی}{\pLRE {۳۱}}{subsection.2.20.2}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۲۱}}هم‌ارزی تعادل ارو–دبرو و تعادل ترتیبی}{\pLRE {۳۱}}{section.2.21}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲۱}.\pLRE {۱}}شهود هم‌ارزی}{\pLRE {۳۱}}{subsection.2.21.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲۱}.\pLRE {۲}}اثبات رابطهٔ قیمت‌ها}{\pLRE {۳۲}}{subsection.2.21.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲۱}.\pLRE {۳}}نقش ثروت مالی در معاملات ترتیبی}{\pLRE {۳۲}}{subsection.2.21.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۲۲}}پوشش بازار: چه زمانی دارایی‌های موجود بازار را کامل می‌کنند؟}{\pLRE {۳۳}}{section.2.22}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲۲}.\pLRE {۱}}از تعداد دارایی‌ها به فضای پرداخت‌ها}{\pLRE {۳۳}}{subsection.2.22.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲۲}.\pLRE {۲}}مثال عددی: دو دارایی و دو وضعیت}{\pLRE {۳۳}}{subsection.2.22.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲۲}.\pLRE {۳}}نتیجهٔ مهم}{\pLRE {۳۴}}{subsection.2.22.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۲۳}}مثال آموزشی یکپارچه: بیمهٔ شوک درآمدی}{\pLRE {۳۴}}{section.2.23}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۲۴}}الگوریتم نگیشی: پیوند قیمت، ثروت و تخصیص}{\pLRE {۳۴}}{section.2.24}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۲۵}}جمع‌بندی مفهومی و پیوند با فصل‌های بعد}{\pLRE {۳۵}}{section.2.25}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۲۶}}تمرین‌های پایان فصل}{\pLRE {۳۵}}{section.2.26}%
+\contentsline {section}{واژه‌نامهٔ فارسی–انگلیسی}{\pLRE {۳۶}}{section*.10}%
+\contentsline {section}{منابع و راهنمای مطالعه}{\pLRE {۳۶}}{section*.11}%
+\contentsline {chapter}{درخت لوکاس و قیمت‌گذاری دارایی‌ها}{\pLRE {۳۷}}{chapter*.12}%
+\contentsline {section}{جایگاه فصل و نسبت آن با منابع درس}{\pLRE {۳۷}}{section*.13}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۲۷}}مسئلهٔ اصلی قیمت‌گذاری دارایی}{\pLRE {۳۷}}{section.2.27}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲۷}.\pLRE {۱}}چرا یک سهم امروز قیمت دارد؟}{\pLRE {۳۷}}{subsection.2.27.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲۷}.\pLRE {۲}}اقتصاد مبادله‌ای و مصرف نماینده}{\pLRE {۳۸}}{subsection.2.27.2}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۲۸}}معادلهٔ اویلر دارایی و عامل تنزیل تصادفی}{\pLRE {۳۸}}{section.2.28}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲۸}.\pLRE {۱}}تصمیم خانوار میان مصرف و نگهداری سهم}{\pLRE {۳۸}}{subsection.2.28.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲۸}.\pLRE {۲}}استخراج شرط بهینگی}{\pLRE {۳۸}}{subsection.2.28.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲۸}.\pLRE {۳}}قیمت‌گذاری سهم}{\pLRE {۳۹}}{subsection.2.28.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۲۹}}فرایند مارکف دووضعیتی رشد موهبت}{\pLRE {۳۹}}{section.2.29}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲۹}.\pLRE {۱}}شوک رشد و دو وضعیت چرخه}{\pLRE {۳۹}}{subsection.2.29.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲۹}.\pLRE {۲}}ماتریس انتقال}{\pLRE {۳۹}}{subsection.2.29.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲۹}.\pLRE {۳}}توزیع مانا}{\pLRE {۴۰}}{subsection.2.29.3}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲۹}.\pLRE {۴}}تفسیر پارامتر ماندگاری}{\pLRE {۴۰}}{subsection.2.29.4}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۳۰}}حدس خطی قیمت سهام و دستگاه دو معادله‌ای}{\pLRE {۴۰}}{section.2.30}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳۰}.\pLRE {۱}}چرا قیمت را متناسب با سود سهام حدس می‌زنیم؟}{\pLRE {۴۰}}{subsection.2.30.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳۰}.\pLRE {۲}}جای‌گذاری در معادلهٔ اویلر}{\pLRE {۴۱}}{subsection.2.30.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳۰}.\pLRE {۳}}حل ماتریسی}{\pLRE {۴۱}}{subsection.2.30.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۳۱}}نرخ بدون ریسک}{\pLRE {۴۲}}{section.2.31}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳۱}.\pLRE {۱}}قیمت اوراق بدون ریسک}{\pLRE {۴۲}}{subsection.2.31.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳۱}.\pLRE {۲}}شهود اقتصادی}{\pLRE {۴۲}}{subsection.2.31.2}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۳۲}}بازده سهام و صرف ریسک}{\pLRE {۴۲}}{section.2.32}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳۲}.\pLRE {۱}}بازده ناخالص در هر گذار}{\pLRE {۴۲}}{subsection.2.32.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳۲}.\pLRE {۲}}بازده مورد انتظار بازار در توزیع مانا}{\pLRE {۴۳}}{subsection.2.32.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳۲}.\pLRE {۳}}استخراج رابطهٔ کوواریانس}{\pLRE {۴۳}}{subsection.2.32.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۳۳}}مثال عددی دووضعیتی}{\pLRE {۴۴}}{section.2.33}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۳۴}}قیمت سهام به‌عنوان ارزش فعلی سودهای سهام}{\pLRE {۴۴}}{section.2.34}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳۴}.\pLRE {۱}}تکرار معادلهٔ قیمت}{\pLRE {۴۴}}{subsection.2.34.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳۴}.\pLRE {۲}}حباب دارایی چه معنایی دارد؟}{\pLRE {۴۵}}{subsection.2.34.2}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۳۵}}معمای صرف ریسک سهام}{\pLRE {۴۵}}{section.2.35}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳۵}.\pLRE {۱}}مشاهدهٔ تجربی و پیش‌بینی مدل}{\pLRE {۴۵}}{subsection.2.35.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳۵}.\pLRE {۲}}نقش عامل تنزیل تصادفی}{\pLRE {۴۶}}{subsection.2.35.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳۵}.\pLRE {۳}}معمای نرخ بدون ریسک}{\pLRE {۴۶}}{subsection.2.35.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۳۶}}پاسخ‌های نظری مطرح‌شده در اسلایدها}{\pLRE {۴۶}}{section.2.36}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳۶}.\pLRE {۱}}ترجیحات اپستین–زین–ویل}{\pLRE {۴۶}}{subsection.2.36.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳۶}.\pLRE {۲}}تشکیل عادت در مصرف}{\pLRE {۴۶}}{subsection.2.36.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳۶}.\pLRE {۳}}بازارهای ناقص و ریسک‌های بیمه‌نشده}{\pLRE {۴۶}}{subsection.2.36.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۳۷}}روش حل محاسباتی مدل دووضعیتی}{\pLRE {۴۷}}{section.2.37}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۳۸}}جمع‌بندی مفهومی}{\pLRE {۴۷}}{section.2.38}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۳۹}}تمرین‌های پایان فصل}{\pLRE {۴۸}}{section.2.39}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۴۰}}واژه‌نامهٔ فارسی ـ انگلیسی}{\pLRE {۴۸}}{section.2.40}%
+\contentsline {section}{منابع و راهنمای مطالعه}{\pLRE {۴۹}}{section*.14}%
+\contentsline {chapter}{برنامه‌ریزی پویای تصادفی و توقف بهینه}{\pLRE {۵۰}}{chapter*.15}%
+\contentsline {section}{جایگاه فصل و نسبت آن با منابع درس}{\pLRE {۵۰}}{section*.16}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۴۱}}از تصمیم ترتیبی تا برنامه‌ریزی پویا}{\pLRE {۵۰}}{section.2.41}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۱}.\pLRE {۱}}چرا تصمیم امروز به آینده وابسته است؟}{\pLRE {۵۰}}{subsection.2.41.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۱}.\pLRE {۲}}اجزای یک مسئلهٔ بازگشتی}{\pLRE {۵۱}}{subsection.2.41.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۱}.\pLRE {۳}}اصل بهینگی و تابع ارزش}{\pLRE {۵۱}}{subsection.2.41.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۴۲}}کنترل تصادفی و زمان‌بندی شوک}{\pLRE {۵۲}}{section.2.42}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۲}.\pLRE {۱}}صورت‌بندی عمومی}{\pLRE {۵۲}}{subsection.2.42.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۲}.\pLRE {۲}}معادلهٔ بلمن تصادفی}{\pLRE {۵۲}}{subsection.2.42.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۲}.\pLRE {۳}}دو ترتیب زمانی متفاوت}{\pLRE {۵۲}}{subsection.2.42.3}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۲}.\pLRE {۴}}فضای حالت و کفایت اطلاعات}{\pLRE {۵۳}}{subsection.2.42.4}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۴۳}}مدل توقف بهینهٔ کیک در اسلایدهای درس}{\pLRE {۵۳}}{section.2.43}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۳}.\pLRE {۱}}صورت مسئله و مفروضات}{\pLRE {۵۳}}{subsection.2.43.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۳}.\pLRE {۲}}زمان‌بندی دقیق تصمیم}{\pLRE {۵۳}}{subsection.2.43.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۳}.\pLRE {۳}}ساخت معادلهٔ بلمن از دو گزینه}{\pLRE {۵۴}}{subsection.2.43.3}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۳}.\pLRE {۴}}چرا تابع ارزش به اندازهٔ کیک همگن است؟}{\pLRE {۵۴}}{subsection.2.43.4}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۳}.\pLRE {۵}}استخراج آستانهٔ توقف}{\pLRE {۵۵}}{subsection.2.43.5}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۳}.\pLRE {۶}}تفسیر اقتصادی آستانه}{\pLRE {۵۵}}{subsection.2.43.6}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۳}.\pLRE {۷}}نقش پارامترها}{\pLRE {۵۵}}{subsection.2.43.7}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۴۴}}مثال عددی حل‌شده برای قاعدهٔ آستانه‌ای}{\pLRE {۵۶}}{section.2.44}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۴۵}}توقف بهینه به‌عنوان یک مسئلهٔ عمومی‌تر}{\pLRE {۵۷}}{section.2.45}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۵}.\pLRE {۱}}زمان توقف}{\pLRE {۵۷}}{subsection.2.45.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۵}.\pLRE {۲}}ارزش اختیار و هزینهٔ انتظار}{\pLRE {۵۷}}{subsection.2.45.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۵}.\pLRE {۳}}کاربردهای اقتصادی}{\pLRE {۵۷}}{subsection.2.45.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۴۶}}پیوند برنامه‌ریزی پویا با معادلهٔ اویلر}{\pLRE {۵۸}}{section.2.46}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۶}.\pLRE {۱}}چرا معادلهٔ اویلر از بلمن بیرون می‌آید؟}{\pLRE {۵۸}}{subsection.2.46.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۶}.\pLRE {۲}}استخراج اویلر در محیط تصادفی}{\pLRE {۵۸}}{subsection.2.46.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۶}.\pLRE {۳}}تفسیر اقتصادی اویلر تصادفی}{\pLRE {۵۹}}{subsection.2.46.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۴۷}}مسئلهٔ مصرف–پس‌انداز با درآمد تصادفی}{\pLRE {۵۹}}{section.2.47}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۷}.\pLRE {۱}}صورت‌بندی خانوار}{\pLRE {۵۹}}{subsection.2.47.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۷}.\pLRE {۲}}معادلهٔ بلمن}{\pLRE {۵۹}}{subsection.2.47.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۷}.\pLRE {۳}}شرط مرتبهٔ اول و شرط اویلر}{\pLRE {۶۰}}{subsection.2.47.3}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۷}.\pLRE {۴}}مثال دووضعیتی از امید شرطی}{\pLRE {۶۰}}{subsection.2.47.4}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۴۸}}شرایط مرزی، عرضی و عدم‌پونزی}{\pLRE {۶۰}}{section.2.48}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۸}.\pLRE {۱}}چرا شرط اویلر به‌تنهایی کافی نیست؟}{\pLRE {۶۰}}{subsection.2.48.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۸}.\pLRE {۲}}قید بودجهٔ بین‌دوره‌ای}{\pLRE {۶۱}}{subsection.2.48.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۸}.\pLRE {۳}}شرط عرضی}{\pLRE {۶۱}}{subsection.2.48.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۴۹}}روش‌های حل عددی برنامه‌های پویا}{\pLRE {۶۱}}{section.2.49}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۹}.\pLRE {۱}}چرا به روش عددی نیاز داریم؟}{\pLRE {۶۱}}{subsection.2.49.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۹}.\pLRE {۲}}گسسته‌سازی فضای حالت}{\pLRE {۶۲}}{subsection.2.49.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۹}.\pLRE {۳}}تکرار تابع ارزش}{\pLRE {۶۲}}{subsection.2.49.3}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۹}.\pLRE {۴}}الگوریتم بهبود سیاست هاوارد}{\pLRE {۶۲}}{subsection.2.49.4}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۹}.\pLRE {۵}}تقریب تابع ارزش}{\pLRE {۶۳}}{subsection.2.49.5}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴۹}.\pLRE {۶}}نفرین ابعاد}{\pLRE {۶۳}}{subsection.2.49.6}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۵۰}}الگوریتم محاسباتی برای مدل کیک}{\pLRE {۶۳}}{section.2.50}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۵۱}}جمع‌بندی مفهومی و پیوند با فصل‌های پیشین}{\pLRE {۶۴}}{section.2.51}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۵۲}}تمرین‌های پایان فصل}{\pLRE {۶۴}}{section.2.52}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۵۳}}واژه‌نامهٔ فارسی–انگلیسی}{\pLRE {۶۵}}{section.2.53}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۵۴}}منابع و محدودهٔ پوشش}{\pLRE {۶۶}}{section.2.54}%
+\contentsline {chapter}{بازارهای ناقص، پس‌انداز احتیاطی و توزیع ثروت}{\pLRE {۶۷}}{chapter*.17}%
+\contentsline {section}{جایگاه فصل و نسبت آن با منابع درس}{\pLRE {۶۷}}{section*.18}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۵۵}}از بازار کامل به بازار ناقص: چه چیزی تغییر می‌کند؟}{\pLRE {۶۷}}{section.2.55}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۵۵}.\pLRE {۱}}بازار کامل به‌عنوان معیار مرجع}{\pLRE {۶۷}}{subsection.2.55.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۵۵}.\pLRE {۲}}چرا توزیع ثروت اهمیت کلان پیدا می‌کند؟}{\pLRE {۶۸}}{subsection.2.55.2}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۵۶}}مسئلهٔ خانوار: پس‌انداز با درآمد تصادفی}{\pLRE {۶۸}}{section.2.56}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۵۶}.\pLRE {۱}}محیط اقتصادی و متغیرهای حالت}{\pLRE {۶۸}}{subsection.2.56.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۵۶}.\pLRE {۲}}قید استقراض}{\pLRE {۶۸}}{subsection.2.56.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۵۶}.\pLRE {۳}}صورت‌بندی بازگشتی}{\pLRE {۶۹}}{subsection.2.56.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۵۷}}استخراج شرط اویلر و نقش قید استقراض}{\pLRE {۶۹}}{section.2.57}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۵۷}.\pLRE {۱}}حالت نامقید}{\pLRE {۶۹}}{subsection.2.57.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۵۷}.\pLRE {۲}}حالت مقید و شرایط KKT}{\pLRE {۷۰}}{subsection.2.57.2}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۵۸}}پس‌انداز احتیاطی: تفاوت ریسک‌گریزی و احتیاط}{\pLRE {۷۰}}{section.2.58}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۵۸}.\pLRE {۱}}یک تقریب مرتبهٔ دوم}{\pLRE {۷۱}}{subsection.2.58.1}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۵۹}}مثال عددی: تصمیم پس‌انداز و قید نقدینگی}{\pLRE {۷۱}}{section.2.59}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۶۰}}خودبیمه‌گری و توابع سیاست دارایی}{\pLRE {۷۱}}{section.2.60}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۶۰}.\pLRE {۱}}منطق بافر دارایی}{\pLRE {۷۱}}{subsection.2.60.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۶۰}.\pLRE {۲}}نمودار سیاست و خط ۴۵ درجه}{\pLRE {۷۲}}{subsection.2.60.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۶۰}.\pLRE {۳}}مجموعهٔ ارگودیک و پویایی ثروت}{\pLRE {۷۲}}{subsection.2.60.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۶۱}}از رفتار فردی به توزیع مانای ثروت}{\pLRE {۷۲}}{section.2.61}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۶۱}.\pLRE {۱}}قانون حرکت توزیع}{\pLRE {۷۲}}{subsection.2.61.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۶۱}.\pLRE {۲}}گسسته‌سازی و ماتریس انتقال مشترک}{\pLRE {۷۳}}{subsection.2.61.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۶۱}.\pLRE {۳}}مثال عددی دو وضعیت درآمدی}{\pLRE {۷۳}}{subsection.2.61.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۶۲}}تعادل عمومی در مدل بویلی و آیاراگاری}{\pLRE {۷۴}}{section.2.62}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۶۲}.\pLRE {۱}}چرا نرخ بهره دیگر صرفاً یک پارامتر نیست؟}{\pLRE {۷۴}}{subsection.2.62.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۶۲}.\pLRE {۲}}تعریف تعادل ایستای تصادفی}{\pLRE {۷۴}}{subsection.2.62.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۶۲}.\pLRE {۳}}الگوریتم محاسبهٔ تعادل}{\pLRE {۷۴}}{subsection.2.62.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۶۳}}پس‌انداز احتیاطی و رفتار بلندمدت}{\pLRE {۷۵}}{section.2.63}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۶۳}.\pLRE {۱}}چرا \(\beta R<1\) در برخی مدل‌ها مهم است؟}{\pLRE {۷۵}}{subsection.2.63.1}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۶۴}}مدل‌های با متغیرهای کلان متغیر}{\pLRE {۷۵}}{section.2.64}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۶۵}}تمرین عددی: یک مسئلهٔ کوچک روی شبکه}{\pLRE {۷۶}}{section.2.65}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۶۶}}نکات روش‌شناختی و تفسیر اقتصادی}{\pLRE {۷۶}}{section.2.66}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۶۷}}جمع‌بندی فصل}{\pLRE {۷۷}}{section.2.67}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۶۸}}تمرین‌های پایان فصل}{\pLRE {۷۷}}{section.2.68}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۶۹}}واژه‌نامهٔ فارسی–انگلیسی}{\pLRE {۷۷}}{section.2.69}%
+\contentsline {section}{منابع و راهنمای مطالعه}{\pLRE {۷۸}}{section*.19}%
+\contentsline {chapter}{حل تشریحی منتخب تمرین‌ها}{\pLRE {۷۹}}{appendix*.20}%
+\contentsline {section}{\numberline {\relax .\pLRE {۱}}فصل اول: فرایندهای تصادفی}{\pLRE {۷۹}}{appendix.Alph0.1}%
+\contentsline {section}{\numberline {\relax .\pLRE {۲}}فصل دوم: انتخاب تحت عدم‌اطمینان و ریسک}{\pLRE {۸۰}}{appendix.Alph0.2}%
+\contentsline {section}{\numberline {\relax .\pLRE {۳}}فصل سوم: تعادل عمومی و بازارهای کامل}{\pLRE {۸۰}}{appendix.Alph0.3}%
+\contentsline {section}{\numberline {\relax .\pLRE {۴}}فصل چهارم: درخت لوکاس و قیمت‌گذاری دارایی‌ها}{\pLRE {۸۱}}{appendix.Alph0.4}%
+\contentsline {section}{\numberline {\relax .\pLRE {۵}}فصل پنجم: برنامه‌ریزی پویای تصادفی و توقف بهینه}{\pLRE {۸۱}}{appendix.Alph0.5}%
+\contentsline {section}{\numberline {\relax .\pLRE {۶}}فصل ششم: بازارهای ناقص و خودبیمه‌گری}{\pLRE {۸۲}}{appendix.Alph0.6}%
+\contentsline {chapter}{منابع اصلی و شیوهٔ ارجاع}{\pLRE {۸۴}}{appendix*.32}%

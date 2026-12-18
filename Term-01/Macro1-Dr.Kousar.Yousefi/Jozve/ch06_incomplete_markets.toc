@@ -1,0 +1,37 @@
+\xpg@aux {}{persian}
+\contentsline {chapter}{\numberline {\pLRE {۶}}بازارهای ناقص، پس‌انداز احتیاطی و توزیع ثروت}{\pLRE {۱}}{chapter.6}%
+\contentsline {section}{جایگاه فصل و نسبت آن با منابع درس}{\pLRE {۱}}{section*.2}%
+\contentsline {section}{\numberline {\pLRE {۶}.\pLRE {۱}}از بازار کامل به بازار ناقص: چه چیزی تغییر می‌کند؟}{\pLRE {۱}}{section.6.1}%
+\contentsline {subsection}{\numberline {\pLRE {۶}.\pLRE {۱}.\pLRE {۱}}بازار کامل به‌عنوان معیار مرجع}{\pLRE {۱}}{subsection.6.1.1}%
+\contentsline {subsection}{\numberline {\pLRE {۶}.\pLRE {۱}.\pLRE {۲}}چرا توزیع ثروت اهمیت کلان پیدا می‌کند؟}{\pLRE {۲}}{subsection.6.1.2}%
+\contentsline {section}{\numberline {\pLRE {۶}.\pLRE {۲}}مسئلهٔ خانوار: پس‌انداز با درآمد تصادفی}{\pLRE {۲}}{section.6.2}%
+\contentsline {subsection}{\numberline {\pLRE {۶}.\pLRE {۲}.\pLRE {۱}}محیط اقتصادی و متغیرهای حالت}{\pLRE {۲}}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {\pLRE {۶}.\pLRE {۲}.\pLRE {۲}}قید استقراض}{\pLRE {۲}}{subsection.6.2.2}%
+\contentsline {subsection}{\numberline {\pLRE {۶}.\pLRE {۲}.\pLRE {۳}}صورت‌بندی بازگشتی}{\pLRE {۳}}{subsection.6.2.3}%
+\contentsline {section}{\numberline {\pLRE {۶}.\pLRE {۳}}استخراج شرط اویلر و نقش قید استقراض}{\pLRE {۳}}{section.6.3}%
+\contentsline {subsection}{\numberline {\pLRE {۶}.\pLRE {۳}.\pLRE {۱}}حالت نامقید}{\pLRE {۳}}{subsection.6.3.1}%
+\contentsline {subsection}{\numberline {\pLRE {۶}.\pLRE {۳}.\pLRE {۲}}حالت مقید و شرایط KKT}{\pLRE {۴}}{subsection.6.3.2}%
+\contentsline {section}{\numberline {\pLRE {۶}.\pLRE {۴}}پس‌انداز احتیاطی: تفاوت ریسک‌گریزی و احتیاط}{\pLRE {۴}}{section.6.4}%
+\contentsline {subsection}{\numberline {\pLRE {۶}.\pLRE {۴}.\pLRE {۱}}یک تقریب مرتبهٔ دوم}{\pLRE {۵}}{subsection.6.4.1}%
+\contentsline {section}{\numberline {\pLRE {۶}.\pLRE {۵}}مثال عددی: تصمیم پس‌انداز و قید نقدینگی}{\pLRE {۵}}{section.6.5}%
+\contentsline {section}{\numberline {\pLRE {۶}.\pLRE {۶}}خودبیمه‌گری و توابع سیاست دارایی}{\pLRE {۵}}{section.6.6}%
+\contentsline {subsection}{\numberline {\pLRE {۶}.\pLRE {۶}.\pLRE {۱}}منطق بافر دارایی}{\pLRE {۵}}{subsection.6.6.1}%
+\contentsline {subsection}{\numberline {\pLRE {۶}.\pLRE {۶}.\pLRE {۲}}نمودار سیاست و خط ۴۵ درجه}{\pLRE {۶}}{subsection.6.6.2}%
+\contentsline {subsection}{\numberline {\pLRE {۶}.\pLRE {۶}.\pLRE {۳}}مجموعهٔ ارگودیک و پویایی ثروت}{\pLRE {۶}}{subsection.6.6.3}%
+\contentsline {section}{\numberline {\pLRE {۶}.\pLRE {۷}}از رفتار فردی به توزیع مانای ثروت}{\pLRE {۶}}{section.6.7}%
+\contentsline {subsection}{\numberline {\pLRE {۶}.\pLRE {۷}.\pLRE {۱}}قانون حرکت توزیع}{\pLRE {۶}}{subsection.6.7.1}%
+\contentsline {subsection}{\numberline {\pLRE {۶}.\pLRE {۷}.\pLRE {۲}}گسسته‌سازی و ماتریس انتقال مشترک}{\pLRE {۷}}{subsection.6.7.2}%
+\contentsline {subsection}{\numberline {\pLRE {۶}.\pLRE {۷}.\pLRE {۳}}مثال عددی دو وضعیت درآمدی}{\pLRE {۷}}{subsection.6.7.3}%
+\contentsline {section}{\numberline {\pLRE {۶}.\pLRE {۸}}تعادل عمومی در مدل بویلی و آیاراگاری}{\pLRE {۸}}{section.6.8}%
+\contentsline {subsection}{\numberline {\pLRE {۶}.\pLRE {۸}.\pLRE {۱}}چرا نرخ بهره دیگر صرفاً یک پارامتر نیست؟}{\pLRE {۸}}{subsection.6.8.1}%
+\contentsline {subsection}{\numberline {\pLRE {۶}.\pLRE {۸}.\pLRE {۲}}تعریف تعادل ایستای تصادفی}{\pLRE {۸}}{subsection.6.8.2}%
+\contentsline {subsection}{\numberline {\pLRE {۶}.\pLRE {۸}.\pLRE {۳}}الگوریتم محاسبهٔ تعادل}{\pLRE {۸}}{subsection.6.8.3}%
+\contentsline {section}{\numberline {\pLRE {۶}.\pLRE {۹}}پس‌انداز احتیاطی و رفتار بلندمدت}{\pLRE {۹}}{section.6.9}%
+\contentsline {subsection}{\numberline {\pLRE {۶}.\pLRE {۹}.\pLRE {۱}}چرا \(\beta R<1\) در برخی مدل‌ها مهم است؟}{\pLRE {۹}}{subsection.6.9.1}%
+\contentsline {section}{\numberline {\pLRE {۶}.\pLRE {۱۰}}مدل‌های با متغیرهای کلان متغیر}{\pLRE {۹}}{section.6.10}%
+\contentsline {section}{\numberline {\pLRE {۶}.\pLRE {۱۱}}تمرین عددی: یک مسئلهٔ کوچک روی شبکه}{\pLRE {۱۰}}{section.6.11}%
+\contentsline {section}{\numberline {\pLRE {۶}.\pLRE {۱۲}}نکات روش‌شناختی و تفسیر اقتصادی}{\pLRE {۱۰}}{section.6.12}%
+\contentsline {section}{\numberline {\pLRE {۶}.\pLRE {۱۳}}جمع‌بندی فصل}{\pLRE {۱۱}}{section.6.13}%
+\contentsline {section}{\numberline {\pLRE {۶}.\pLRE {۱۴}}تمرین‌های پایان فصل}{\pLRE {۱۱}}{section.6.14}%
+\contentsline {section}{\numberline {\pLRE {۶}.\pLRE {۱۵}}واژه‌نامهٔ فارسی–انگلیسی}{\pLRE {۱۱}}{section.6.15}%
+\contentsline {section}{منابع و راهنمای مطالعه}{\pLRE {۱۲}}{section*.3}%

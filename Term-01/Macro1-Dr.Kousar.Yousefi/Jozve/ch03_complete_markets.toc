@@ -1,0 +1,43 @@
+\xpg@aux {}{persian}
+\contentsline {chapter}{\numberline {\pLRE {۳}}تعادل عمومی تحت عدم‌اطمینان و بازارهای کامل}{\pLRE {۱}}{chapter.3}%
+\contentsline {section}{جایگاه فصل و نسبت آن با منابع درس}{\pLRE {۱}}{section*.2}%
+\contentsline {section}{\numberline {\pLRE {۳}.\pLRE {۱}}چرا عدم‌اطمینان مسئلهٔ تعادل عمومی را تغییر می‌دهد؟}{\pLRE {۱}}{section.3.1}%
+\contentsline {section}{\numberline {\pLRE {۳}.\pLRE {۲}}ساختار فیزیکی اقتصاد: عاملان، موهبت و ترجیحات}{\pLRE {۲}}{section.3.2}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۲}.\pLRE {۱}}امکان‌پذیری منابع}{\pLRE {۲}}{subsection.3.2.1}%
+\contentsline {section}{\numberline {\pLRE {۳}.\pLRE {۳}}سه ساختار نهادی: بازار کامل، ناقص و آتارکی}{\pLRE {۲}}{section.3.3}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۳}.\pLRE {۱}}بازار کامل ارو–دبرو}{\pLRE {۲}}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۳}.\pLRE {۲}}بازار ناقص}{\pLRE {۳}}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۳}.\pLRE {۳}}آتارکی یا خودمختاری}{\pLRE {۳}}{subsection.3.3.3}%
+\contentsline {section}{\numberline {\pLRE {۳}.\pLRE {۴}}تعادل رقابتی ارو–دبرو: همهٔ معاملات در زمان صفر}{\pLRE {۳}}{section.3.4}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۴}.\pLRE {۱}}قیمت کالاهای تاریخ–وضعیت}{\pLRE {۳}}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۴}.\pLRE {۲}}استخراج شرط مرتبهٔ اول}{\pLRE {۴}}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۴}.\pLRE {۳}}تعبیر اقتصادی قیمت‌های حالت}{\pLRE {۴}}{subsection.3.4.3}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۴}.\pLRE {۴}}تعریف تعادل رقابتی}{\pLRE {۴}}{subsection.3.4.4}%
+\contentsline {section}{\numberline {\pLRE {۳}.\pLRE {۵}}تسهیم ریسک و هموارسازی مصرف}{\pLRE {۵}}{section.3.5}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۵}.\pLRE {۱}}نسبت مطلوبیت‌های نهایی}{\pLRE {۵}}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۵}.\pLRE {۲}}چرا این شرط به معنای بیمهٔ شوک فردی است؟}{\pLRE {۵}}{subsection.3.5.2}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۵}.\pLRE {۳}}مثال دو خانوار با موهبت‌های متقابل}{\pLRE {۵}}{subsection.3.5.3}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۵}.\pLRE {۴}}حالت مطلوبیت CRRA}{\pLRE {۶}}{subsection.3.5.4}%
+\contentsline {section}{\numberline {\pLRE {۳}.\pLRE {۶}}مسئلهٔ برنامه‌ریز اجتماعی و ارتباط با تعادل رقابتی}{\pLRE {۶}}{section.3.6}%
+\contentsline {section}{\numberline {\pLRE {۳}.\pLRE {۷}}ساختار معاملاتی دوم: تعادل ترتیبی با اوراق ارو}{\pLRE {۷}}{section.3.7}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۷}.\pLRE {۱}}چرا به بازارهای دوره‌به‌دوره نیاز داریم؟}{\pLRE {۷}}{subsection.3.7.1}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۷}.\pLRE {۲}}قید بودجهٔ ترتیبی}{\pLRE {۷}}{subsection.3.7.2}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۷}.\pLRE {۳}}شرط مرتبهٔ اول و قیمت اوراق ارو}{\pLRE {۷}}{subsection.3.7.3}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۷}.\pLRE {۴}}رابطهٔ قیمت‌های ارو–دبرو و اوراق ارو}{\pLRE {۷}}{subsection.3.7.4}%
+\contentsline {section}{\numberline {\pLRE {۳}.\pLRE {۸}}قید عدم امکان بازی پونزی و حد طبیعی بدهی}{\pLRE {۸}}{section.3.8}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۸}.\pLRE {۱}}مسئلهٔ استقراض نامحدود}{\pLRE {۸}}{subsection.3.8.1}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۸}.\pLRE {۲}}قید ارزش حال و شرط غیرپونزی}{\pLRE {۸}}{subsection.3.8.2}%
+\contentsline {section}{\numberline {\pLRE {۳}.\pLRE {۹}}هم‌ارزی تعادل ارو–دبرو و تعادل ترتیبی}{\pLRE {۹}}{section.3.9}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۹}.\pLRE {۱}}شهود هم‌ارزی}{\pLRE {۹}}{subsection.3.9.1}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۹}.\pLRE {۲}}اثبات رابطهٔ قیمت‌ها}{\pLRE {۹}}{subsection.3.9.2}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۹}.\pLRE {۳}}نقش ثروت مالی در معاملات ترتیبی}{\pLRE {۹}}{subsection.3.9.3}%
+\contentsline {section}{\numberline {\pLRE {۳}.\pLRE {۱۰}}پوشش بازار: چه زمانی دارایی‌های موجود بازار را کامل می‌کنند؟}{\pLRE {۱۰}}{section.3.10}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۱۰}.\pLRE {۱}}از تعداد دارایی‌ها به فضای پرداخت‌ها}{\pLRE {۱۰}}{subsection.3.10.1}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۱۰}.\pLRE {۲}}مثال عددی: دو دارایی و دو وضعیت}{\pLRE {۱۰}}{subsection.3.10.2}%
+\contentsline {subsection}{\numberline {\pLRE {۳}.\pLRE {۱۰}.\pLRE {۳}}نتیجهٔ مهم}{\pLRE {۱۱}}{subsection.3.10.3}%
+\contentsline {section}{\numberline {\pLRE {۳}.\pLRE {۱۱}}مثال آموزشی یکپارچه: بیمهٔ شوک درآمدی}{\pLRE {۱۱}}{section.3.11}%
+\contentsline {section}{\numberline {\pLRE {۳}.\pLRE {۱۲}}الگوریتم نگیشی: پیوند قیمت، ثروت و تخصیص}{\pLRE {۱۱}}{section.3.12}%
+\contentsline {section}{\numberline {\pLRE {۳}.\pLRE {۱۳}}جمع‌بندی مفهومی و پیوند با فصل‌های بعد}{\pLRE {۱۲}}{section.3.13}%
+\contentsline {section}{\numberline {\pLRE {۳}.\pLRE {۱۴}}تمرین‌های پایان فصل}{\pLRE {۱۲}}{section.3.14}%
+\contentsline {section}{واژه‌نامهٔ فارسی–انگلیسی}{\pLRE {۱۳}}{section*.3}%
+\contentsline {section}{منابع و راهنمای مطالعه}{\pLRE {۱۳}}{section*.4}%

@@ -1,0 +1,43 @@
+\xpg@aux {}{persian}
+\contentsline {chapter}{\numberline {\pLRE {۴}}درخت لوکاس و قیمت‌گذاری دارایی‌ها}{\pLRE {۱}}{chapter.4}%
+\contentsline {section}{جایگاه فصل و نسبت آن با منابع درس}{\pLRE {۱}}{section*.2}%
+\contentsline {section}{\numberline {\pLRE {۴}.\pLRE {۱}}مسئلهٔ اصلی قیمت‌گذاری دارایی}{\pLRE {۱}}{section.4.1}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۱}.\pLRE {۱}}چرا یک سهم امروز قیمت دارد؟}{\pLRE {۱}}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۱}.\pLRE {۲}}اقتصاد مبادله‌ای و مصرف نماینده}{\pLRE {۲}}{subsection.4.1.2}%
+\contentsline {section}{\numberline {\pLRE {۴}.\pLRE {۲}}معادلهٔ اویلر دارایی و عامل تنزیل تصادفی}{\pLRE {۲}}{section.4.2}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۲}.\pLRE {۱}}تصمیم خانوار میان مصرف و نگهداری سهم}{\pLRE {۲}}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۲}.\pLRE {۲}}استخراج شرط بهینگی}{\pLRE {۲}}{subsection.4.2.2}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۲}.\pLRE {۳}}قیمت‌گذاری سهم}{\pLRE {۳}}{subsection.4.2.3}%
+\contentsline {section}{\numberline {\pLRE {۴}.\pLRE {۳}}فرایند مارکف دووضعیتی رشد موهبت}{\pLRE {۳}}{section.4.3}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۳}.\pLRE {۱}}شوک رشد و دو وضعیت چرخه}{\pLRE {۳}}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۳}.\pLRE {۲}}ماتریس انتقال}{\pLRE {۴}}{subsection.4.3.2}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۳}.\pLRE {۳}}توزیع مانا}{\pLRE {۴}}{subsection.4.3.3}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۳}.\pLRE {۴}}تفسیر پارامتر ماندگاری}{\pLRE {۴}}{subsection.4.3.4}%
+\contentsline {section}{\numberline {\pLRE {۴}.\pLRE {۴}}حدس خطی قیمت سهام و دستگاه دو معادله‌ای}{\pLRE {۴}}{section.4.4}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۴}.\pLRE {۱}}چرا قیمت را متناسب با سود سهام حدس می‌زنیم؟}{\pLRE {۴}}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۴}.\pLRE {۲}}جای‌گذاری در معادلهٔ اویلر}{\pLRE {۵}}{subsection.4.4.2}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۴}.\pLRE {۳}}حل ماتریسی}{\pLRE {۵}}{subsection.4.4.3}%
+\contentsline {section}{\numberline {\pLRE {۴}.\pLRE {۵}}نرخ بدون ریسک}{\pLRE {۶}}{section.4.5}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۵}.\pLRE {۱}}قیمت اوراق بدون ریسک}{\pLRE {۶}}{subsection.4.5.1}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۵}.\pLRE {۲}}شهود اقتصادی}{\pLRE {۶}}{subsection.4.5.2}%
+\contentsline {section}{\numberline {\pLRE {۴}.\pLRE {۶}}بازده سهام و صرف ریسک}{\pLRE {۶}}{section.4.6}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۶}.\pLRE {۱}}بازده ناخالص در هر گذار}{\pLRE {۶}}{subsection.4.6.1}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۶}.\pLRE {۲}}بازده مورد انتظار بازار در توزیع مانا}{\pLRE {۷}}{subsection.4.6.2}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۶}.\pLRE {۳}}استخراج رابطهٔ کوواریانس}{\pLRE {۷}}{subsection.4.6.3}%
+\contentsline {section}{\numberline {\pLRE {۴}.\pLRE {۷}}مثال عددی دووضعیتی}{\pLRE {۸}}{section.4.7}%
+\contentsline {section}{\numberline {\pLRE {۴}.\pLRE {۸}}قیمت سهام به‌عنوان ارزش فعلی سودهای سهام}{\pLRE {۹}}{section.4.8}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۸}.\pLRE {۱}}تکرار معادلهٔ قیمت}{\pLRE {۹}}{subsection.4.8.1}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۸}.\pLRE {۲}}حباب دارایی چه معنایی دارد؟}{\pLRE {۹}}{subsection.4.8.2}%
+\contentsline {section}{\numberline {\pLRE {۴}.\pLRE {۹}}معمای صرف ریسک سهام}{\pLRE {۹}}{section.4.9}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۹}.\pLRE {۱}}مشاهدهٔ تجربی و پیش‌بینی مدل}{\pLRE {۹}}{subsection.4.9.1}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۹}.\pLRE {۲}}نقش عامل تنزیل تصادفی}{\pLRE {۱۰}}{subsection.4.9.2}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۹}.\pLRE {۳}}معمای نرخ بدون ریسک}{\pLRE {۱۰}}{subsection.4.9.3}%
+\contentsline {section}{\numberline {\pLRE {۴}.\pLRE {۱۰}}پاسخ‌های نظری مطرح‌شده در اسلایدها}{\pLRE {۱۰}}{section.4.10}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۱۰}.\pLRE {۱}}ترجیحات اپستین–زین–ویل}{\pLRE {۱۰}}{subsection.4.10.1}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۱۰}.\pLRE {۲}}تشکیل عادت در مصرف}{\pLRE {۱۰}}{subsection.4.10.2}%
+\contentsline {subsection}{\numberline {\pLRE {۴}.\pLRE {۱۰}.\pLRE {۳}}بازارهای ناقص و ریسک‌های بیمه‌نشده}{\pLRE {۱۱}}{subsection.4.10.3}%
+\contentsline {section}{\numberline {\pLRE {۴}.\pLRE {۱۱}}روش حل محاسباتی مدل دووضعیتی}{\pLRE {۱۱}}{section.4.11}%
+\contentsline {section}{\numberline {\pLRE {۴}.\pLRE {۱۲}}جمع‌بندی مفهومی}{\pLRE {۱۱}}{section.4.12}%
+\contentsline {section}{\numberline {\pLRE {۴}.\pLRE {۱۳}}تمرین‌های پایان فصل}{\pLRE {۱۲}}{section.4.13}%
+\contentsline {section}{\numberline {\pLRE {۴}.\pLRE {۱۴}}واژه‌نامهٔ فارسی ـ انگلیسی}{\pLRE {۱۲}}{section.4.14}%
+\contentsline {section}{منابع و راهنمای مطالعه}{\pLRE {۱۳}}{section*.3}%

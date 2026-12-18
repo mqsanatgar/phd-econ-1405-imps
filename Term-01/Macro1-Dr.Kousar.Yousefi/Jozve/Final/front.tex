@@ -1,0 +1,42 @@
+% !TeX program = xelatex
+\documentclass[12pt,a4paper,oneside]{book}
+\usepackage{geometry}\geometry{margin=2.5cm}
+\usepackage{fontspec}\usepackage{polyglossia}
+\setdefaultlanguage{farsi}\setotherlanguage{english}
+\IfFontExistsTF{XB Zar}{\newfontfamily\persianfont[Script=Arabic,Scale=1.05]{XB Zar}}{\newfontfamily\persianfont[Script=Arabic,Scale=1.05]{Amiri}}
+\IfFontExistsTF{XB Zar}{\newfontfamily\persianfontsf[Script=Arabic,Scale=1.05]{XB Zar}}{\newfontfamily\persianfontsf[Script=Arabic,Scale=1.05]{Amiri}}
+\setmainfont{Liberation Serif}
+\usepackage{booktabs,longtable,array,hyperref,enumitem}
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,urlcolor=blue!50!black}
+\begin{document}
+\thispagestyle{empty}
+\vspace*{3cm}
+\begin{center}
+{\Huge\bfseries عدم‌اطمینان و انتخاب تصادفی در اقتصاد کلان\par}
+\vspace{1.2cm}
+{\Large مجموعهٔ یکپارچهٔ شش‌بخشی\par}
+\vspace{0.7cm}
+{\large بر پایهٔ اسلایدهای درس و کتاب \textit{Recursive Macroeconomic Theory}\par}
+\vfill
+{\large جزوهٔ آموزشی تکمیلی ـ سطح تحصیلات تکمیلی\par}
+\vspace{0.5cm}
+{\large ۱۴۰۵\par}
+\end{center}
+\clearpage
+\pagenumbering{roman}
+\chapter*{فهرست فصل‌ها}
+\addcontentsline{toc}{chapter}{فهرست فصل‌ها}
+\begin{enumerate}[leftmargin=*,itemsep=8pt]
+\item فرایندهای تصادفی و ساختار اطلاعات \hfill ۱
+\item انتخاب تحت عدم‌اطمینان، مطلوبیت انتظاری و ریسک \hfill ۱۱
+\item تعادل عمومی تحت عدم‌اطمینان و بازارهای کامل \hfill ۲۳
+\item درخت لوکاس و قیمت‌گذاری دارایی‌ها \hfill ۳۷
+\item برنامه‌ریزی پویای تصادفی و توقف بهینه \hfill ۵۰
+\item بازارهای ناقص، پس‌انداز احتیاطی و توزیع ثروت \hfill ۶۷
+\item پیوست: حل تشریحی منتخب تمرین‌ها \hfill ۸۰
+\item مطالعات موردی برگرفته از کتاب سارجنت و لیونگ‌کویست \hfill ۸۶
+\end{enumerate}
+\vspace{1cm}
+\noindent\textbf{راهنمای فونت و نسخه:} متن فارسی با XB Zar و در صورت نبود آن با Amiri؛ متن لاتین با Liberation Serif حروف‌چینی شده است. فونت FreeSerif در هیچ‌یک از بخش‌های این نسخه به کار نرفته است.
+\clearpage
+\end{document}

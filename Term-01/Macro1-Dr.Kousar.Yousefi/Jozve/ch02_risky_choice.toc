@@ -1,0 +1,40 @@
+\xpg@aux {}{persian}
+\contentsline {chapter}{\numberline {\pLRE {۲}}انتخاب تحت عدم‌اطمینان، مطلوبیت انتظاری و ریسک}{\pLRE {۱}}{chapter.2}%
+\contentsline {section}{جایگاه فصل و نسبت آن با منابع درس}{\pLRE {۱}}{section*.2}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۱}}از انتخاب قطعی به انتخاب تصادفی}{\pLRE {۱}}{section.2.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱}.\pLRE {۱}}چرا مقایسهٔ گزینه‌ها دشوارتر می‌شود؟}{\pLRE {۱}}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱}.\pLRE {۲}}رخداد، وضعیت و تاریخچه}{\pLRE {۲}}{subsection.2.1.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱}.\pLRE {۳}}تاریخچه و اطلاعات}{\pLRE {۲}}{subsection.2.1.3}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۱}.\pLRE {۴}}درخت احتمالات}{\pLRE {۲}}{subsection.2.1.4}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۲}}معیار مطلوبیت انتظاری}{\pLRE {۳}}{section.2.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲}.\pLRE {۱}}اصل جمع‌زدن مطلوبیت‌های وزن‌دهی‌شده}{\pLRE {۳}}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲}.\pLRE {۲}}چرا مطلوبیتِ میانگین با میانگینِ مطلوبیت یکی نیست؟}{\pLRE {۳}}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۲}.\pLRE {۳}}فرض‌های معیار مطلوبیت انتظاری}{\pLRE {۴}}{subsection.2.2.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۳}}ریسک‌گریزی، ریسک‌خنثایی و ریسک‌پذیری}{\pLRE {۴}}{section.2.3}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳}.\pLRE {۱}}انحنای تابع مطلوبیت}{\pLRE {۴}}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳}.\pLRE {۲}}نامساوی ینسن و تفسیر اقتصادی آن}{\pLRE {۴}}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۳}.\pLRE {۳}}معادل قطعی و صرف ریسک}{\pLRE {۴}}{subsection.2.3.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۴}}اندازه‌گیری ریسک‌گریزی: مطلق و نسبی}{\pLRE {۵}}{section.2.4}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴}.\pLRE {۱}}ریسک‌گریزی مطلق}{\pLRE {۵}}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴}.\pLRE {۲}}ریسک‌گریزی نسبی}{\pLRE {۵}}{subsection.2.4.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۴}.\pLRE {۳}}تفاوت مفهومی دو شاخص}{\pLRE {۵}}{subsection.2.4.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۵}}دو خانوادهٔ مهم مطلوبیت: CARA و CRRA}{\pLRE {۶}}{section.2.5}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۵}.\pLRE {۱}}مطلوبیت با ریسک‌گریزی مطلق ثابت (CARA)}{\pLRE {۶}}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۵}.\pLRE {۲}}مطلوبیت با ریسک‌گریزی نسبی ثابت (CRRA)}{\pLRE {۶}}{subsection.2.5.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۵}.\pLRE {۳}}پارامتر ریسک‌گریزی و کشش جانشینی بین‌دوره‌ای}{\pLRE {۷}}{subsection.2.5.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۶}}صرف ریسک و تقریب مرتبهٔ دوم}{\pLRE {۷}}{section.2.6}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۷}}انتخاب پرتفوی}{\pLRE {۸}}{section.2.7}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۷}.\pLRE {۱}}مسئلهٔ اقتصادی}{\pLRE {۸}}{subsection.2.7.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۷}.\pLRE {۲}}صورت‌بندی مسئلهٔ بهینه‌سازی}{\pLRE {۸}}{subsection.2.7.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۷}.\pLRE {۳}}استخراج شرط مرتبهٔ اول}{\pLRE {۸}}{subsection.2.7.3}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۷}.\pLRE {۴}}تفسیر کوواریانسی شرط بهینگی}{\pLRE {۹}}{subsection.2.7.4}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۷}.\pLRE {۵}}مثال دو وضعیتی برای پرتفوی}{\pLRE {۹}}{subsection.2.7.5}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۸}}پیوند با انتخاب بین‌دوره‌ای و اقتصاد کلان}{\pLRE {۹}}{section.2.8}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۸}.\pLRE {۱}}از یک قرعهٔ یک‌دوره‌ای به مصرف در طول زمان}{\pLRE {۹}}{subsection.2.8.1}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۸}.\pLRE {۲}}معادلهٔ اویلر دارایی}{\pLRE {۱۰}}{subsection.2.8.2}%
+\contentsline {subsection}{\numberline {\pLRE {۲}.\pLRE {۸}.\pLRE {۳}}چرا پرداخت در وضعیت بد ارزش بیشتری دارد؟}{\pLRE {۱۰}}{subsection.2.8.3}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۹}}اشتباه‌های رایج در تحلیل انتخاب تصادفی}{\pLRE {۱۰}}{section.2.9}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۱۰}}جمع‌بندی مفهومی}{\pLRE {۱۱}}{section.2.10}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۱۱}}تمرین‌های پیشنهادی}{\pLRE {۱۱}}{section.2.11}%
+\contentsline {section}{\numberline {\pLRE {۲}.\pLRE {۱۲}}منابع و راهنمای مطالعه}{\pLRE {۱۱}}{section.2.12}%
+\contentsline {chapter}{واژه‌نامهٔ کوتاه}{\pLRE {۱۳}}{chapter*.3}%
